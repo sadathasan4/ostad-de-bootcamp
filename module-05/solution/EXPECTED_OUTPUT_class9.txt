@@ -1,0 +1,33 @@
+   WARNING  চেষ্টা 1 ব্যর্থ (উৎসে পৌঁছানো গেল না) — 0.2 সেকেন্ড পরে আবার
+   WARNING  চেষ্টা 2 ব্যর্থ (উৎসে পৌঁছানো গেল না) — 0.4 সেকেন্ড পরে আবার
+   ERROR  লাইন 5 বাদ — BadValueError: quantity সংখ্যা না: 'তিন'
+   ERROR  লাইন 8 বাদ — MissingFieldError: order_id ফাঁকা
+   ERROR  লাইন 10 বাদ — MissingFieldError: ঘর থাকার কথা 8টা, পেলাম 7টা
+   ERROR  লাইন 13 বাদ — BadValueError: quantity শূন্য বা ঋণাত্মক: -2
+   ERROR  লাইন 15 বাদ — BadValueError: তারিখ পড়া গেল না: '08/11/2026'
+   ERROR  লাইন 17 বাদ — BadValueError: amount সংখ্যা না: 'N/A'
+
+========================================================
+  ThelaGari pipeline — সারাংশ
+========================================================
+  মোট সারি      : 20
+  হিসাবে ধরা    : 14
+  বাদ পড়েছে     : 6
+  মোট টাকা      : ৳9592.00
+
+  যে সারিগুলো বাদ পড়লো
+    লাইন   5  BadValueError      quantity সংখ্যা না: 'তিন'
+    লাইন   8  MissingFieldError  order_id ফাঁকা
+    লাইন  10  MissingFieldError  ঘর থাকার কথা 8টা, পেলাম 7টা
+    লাইন  13  BadValueError      quantity শূন্য বা ঋণাত্মক: -2
+    লাইন  15  BadValueError      তারিখ পড়া গেল না: '08/11/2026'
+    লাইন  17  BadValueError      amount সংখ্যা না: 'N/A'
+
+  payment ধরে হিসাব
+    bkash              ৳4424.50
+    card               ৳2586.50
+    cash on delivery   ৳588.25
+    nagad              ৳1992.75
+
+  বিস্তারিত log: module-05/output/pipeline.log
+========================================================

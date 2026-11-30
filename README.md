@@ -74,6 +74,11 @@ module-04/          সপ্তাহ ৪ — dictionary, CSV আর JSON
   starter/          যে ফাইলগুলো আপনি পূরণ করবেন
   solution/         ক্লাসের পরে মেলানোর জন্য
   assignments/      মডিউলের শেষের কাজ
+
+module-05/          সপ্তাহ ৫ — ভাঙা data: exception, logging, retry
+  data/             নোংরা CSV — ২০ সারি, ৬টা ভাঙা
+  starter/          যে ফাইলগুলো আপনি পূরণ করবেন
+  solution/         সমাধান আর নমুনা log
 ```
 
 ---
