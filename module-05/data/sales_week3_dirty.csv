@@ -1,0 +1,31 @@
+order_id,order_date,customer_name,item_name,quantity,amount,payment,status
+ORD100201,2026-11-12,Rahim Uddin,Apel 1kg,3,1657.50,rocket,returned
+ORD100202,2026-11-12,Nusrat Akter,Miniket Chal 5kg,4,2481.00,nagad,delivered
+ORD100203,2026-11-12,Tanvir Hossain,Dim 12pc,2.5,147.25,rocket,delivered
+ORD100204,2026-11-12,Sumaiya Khan,Ilish 1kg,4,6000.00,cash on delivery,delivered
+ORD100205,2026-11-13,Rakib Mia,Apel 1kg,2,1105.00,bkash,delivered
+ORD100206,2026-11-13,Mim Begum,Chaa Pata 400g,3,696.75,upay,delivered
+ORD100207,2026-11-13,Fahim Ahmed,Dim 12pc,1,147.25,nagad,cancelled
+ORD100202,2026-11-13,Jannat Islam,Apel 1kg,4,2210.00,nagad,delivered
+ORD100209,2026-11-14,Sabbir Rahman,Miniket Chal 5kg,1,620.25,nagad,delivered
+ORD100210,2026-11-14,Afsana Chowdhury,Dim 12pc,2,294.50,rocket,delivered
+ORD100211,2026-11-14,Imran Hossain,Ilish 1kg,2,,nagad,delivered
+ORD100212,2026-11-14,Sharmin Akter,Chaa Pata 400g,3,696.75,bkash,delivered
+ORD100213,2026-11-15,Kamal Uddin,Chaa Pata 400g,2,464.50,nagad,delivered
+ORD100214,2026-11-15,Rehana Begum,Soybean Oil 2L,3,1050.00,rocket,cancelled
+ORD100215,2026-11-31,Masud Rana,Apel 1kg,1,552.50,cash on delivery,delivered
+ORD100216,2026-11-15,Taslima Khatun,Soybean Oil 2L,3,1050.00,rocket,delivered
+ORD100217,2026-11-16,Shahin Alam,Doodh 1L,3,279.00,nagad,delivered
+ORD100218,2026-11-16,Nasrin Sultana,Doodh 1L,2,186.00,bkash,delivered
+ORD100219,2026-11-16,Jahid Hasan,Miniket Chal 5kg,3,1860.75,card,delivered,gift wrap
+ORD100220,2026-11-16,Ruma Akter,Peyaj 1kg,4,293.00,rocket,delivered
+ORD100221,2026-11-17,Arif Hossain,Apel 1kg,1,552.50,card,delivered
+ORD100222,2026-11-17,Lima Akter,Dim 12pc,2,294.50,bkash,delivered
+ORD100223,2026-11-17,Sohel Rana,Doodh 1L,3,279.00,cash on delivery,delivered
+ORD100224,2026-11-17,,Peyaj 1kg,3,219.75,card,delivered
+ORD100225,2026-11-18,Habib Ullah,Apel 1kg,3,1657.50,rocket,delivered
+ORD100226,2026-11-18,Tania Sultana,Chaa Pata 400g,1,232.25,nagad,delivered
+ORD100227,2026-11-18,Monir Hossain,Peyaj 1kg,0,219.75,nagad,delivered
+ORD100228,2026-11-18,Shapla Begum,Broiler Murgi 1kg,1,203.00,rocket,delivered
+ORD100229,2026-11-19,Rasel Ahmed,Broiler Murgi 1kg,2,406.00,bkash,delivered
+ORD100230,2026-11-19,Popy Akter,Broiler Murgi 1kg,4,812.00,nagad,delivered

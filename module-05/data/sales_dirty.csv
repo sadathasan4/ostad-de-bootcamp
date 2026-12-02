@@ -2,7 +2,7 @@ order_id,order_date,customer_name,item_name,quantity,amount,payment,status
 ORD100101,2026-11-02,Rahim Uddin,Miniket Chal 5kg,2,1240.50,bkash,delivered
 ORD100102,2026-11-02,Nusrat Akter,Soybean Oil 2L,1,350.00,nagad,delivered
 ORD100103,2026-11-03,Tanvir Hossain,Dim 12pc,3,441.75,cash on delivery,delivered
-ORD100104,2026-11-03,Sumaiya Khan,Ilish 1kg,তিন,1520.00,bkash,delivered
+ORD100104,2026-11-03,Sumaiya Khan,Ilish 1kg,three,1520.00,bkash,delivered
 ORD100105,2026-11-04,Rakib Mia,Broiler Murgi 1kg,4,812.00,card,delivered
 ORD100106,2026-11-04,Mim Begum,Alu 2kg,2,138.50,bkash,delivered
 ,2026-11-05,Fahim Ahmed,Chaa Pata 400g,1,232.25,rocket,delivered

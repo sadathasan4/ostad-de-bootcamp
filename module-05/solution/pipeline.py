@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """
-ক্লাস ৯ — ল্যাবের সমাধান
+Class 9 - Lab solution
 
-একটা নোংরা CSV নিয়ে pipeline চালানো। যে সারিগুলো ভাঙা, সেগুলো log-এ লিখে
-রেখে বাকিগুলো নিয়ে এগিয়ে যাওয়া — আর শেষে একটা সারাংশ।
+Run a pipeline over a dirty CSV file. Broken rows are written to the log,
+the good rows keep going, and at the end we print a summary.
 
-চালান:  python3 module-05/solution/pipeline.py
+Run it (from the repo's main folder):
+
+    python3 module-05/solution/pipeline.py
 """
 
 import csv
@@ -22,41 +24,43 @@ COLUMNS = ["order_id", "order_date", "customer_name", "item_name",
            "quantity", "amount", "payment", "status"]
 
 
-# ---------- নিজের বানানো exception ----------
+# ---------- Our own exceptions ----------
+# Why our own? "ValueError" does not tell us if the problem is in the DATA
+# or in our CODE. A clear name lets `except` catch exactly the right thing.
 class BadRecordError(Exception):
-    """এই সারিটা নেওয়া যাবে না — কারণটা message-এ থাকবে।"""
+    """This row cannot be used. The message says why."""
 
 
 class MissingFieldError(BadRecordError):
-    """ঘরের সংখ্যা মেলেনি, বা জরুরি ঘর ফাঁকা।"""
+    """Wrong number of columns, or a required column is empty."""
 
 
 class BadValueError(BadRecordError):
-    """ঘর আছে, কিন্তু ভেতরের মানটা অর্থহীন।"""
+    """The column is there, but the value inside makes no sense."""
 
 
 class TransientError(Exception):
-    """সাময়িক সমস্যা — আবার চেষ্টা করলে হয়তো হয়ে যাবে।"""
+    """A temporary problem. Trying again later may work."""
 
 
-# ---------- log-এর ব্যবস্থা ----------
+# ---------- Logging setup ----------
 def setup_logging():
-    """একই log দুই জায়গায় — ফাইলে বিস্তারিত, পর্দায় শুধু জরুরিটা।"""
+    """Same log, two places: full detail in the file, only important lines on screen."""
     os.makedirs(OUTDIR, exist_ok=True)
 
     logger = logging.getLogger("thelagari")
     logger.setLevel(logging.DEBUG)
-    logger.handlers.clear()          # বারবার চালালে যেন লাইন ডাবল না হয়
+    logger.handlers.clear()          # so lines are not printed twice if we run again
 
     fmt = logging.Formatter("%(asctime)s  %(levelname)-8s  %(message)s",
                             datefmt="%Y-%m-%d %H:%M:%S")
 
     to_file = logging.FileHandler(LOGFILE, mode="w", encoding="utf-8")
-    to_file.setLevel(logging.DEBUG)
+    to_file.setLevel(logging.DEBUG)          # the file keeps EVERYTHING
     to_file.setFormatter(fmt)
 
     to_screen = logging.StreamHandler()
-    to_screen.setLevel(logging.WARNING)      # পর্দায় শুধু WARNING আর তার উপরে
+    to_screen.setLevel(logging.WARNING)      # the screen shows WARNING and above only
     to_screen.setFormatter(logging.Formatter("   %(levelname)s  %(message)s"))
 
     logger.addHandler(to_file)
@@ -67,113 +71,113 @@ def setup_logging():
 log = setup_logging()
 
 
-# ---------- retry আর exponential backoff ----------
-_attempts_so_far = {"count": 0}          # ডেমোর জন্য — বাস্তবে এটা থাকবে না
+# ---------- Retry with exponential backoff ----------
+_attempts_so_far = {"count": 0}          # only for the demo - not in real code
 
 
 def open_source(path):
-    """ফাইলটা পড়ার চেষ্টা। প্রথম দুইবার ইচ্ছা করে ব্যর্থ হবে।
+    """Try to read the file. The first two tries fail on purpose.
 
-    বাস্তবে এই জায়গায় থাকে একটা API কল বা database connection — যেটা
-    মাঝেমধ্যে এমনিতেই ব্যর্থ হয়।
+    In real life this is an API call or a database connection, which
+    sometimes fails for a moment and then works again.
     """
     _attempts_so_far["count"] = _attempts_so_far["count"] + 1
     if _attempts_so_far["count"] <= 2:
-        raise TransientError("উৎসে পৌঁছানো গেল না")
+        raise TransientError("could not reach the source")
 
     with open(path, encoding="utf-8", newline="") as fh:
         return list(csv.reader(fh))
 
 
 def with_retry(func, path, tries=4, base=0.2):
-    """ব্যর্থ হলে আবার চেষ্টা — প্রতিবার অপেক্ষা দ্বিগুণ।
+    """If it fails, try again - and wait twice as long each time.
 
-    অপেক্ষা: 0.2s → 0.4s → 0.8s. একে বলে exponential backoff.
-    কেন দ্বিগুণ? সার্ভার এমনিতেই চাপে আছে। সমান সময় পরপর ধাক্কা দিলে
-    চাপটা আরো বাড়ে।
+    Waits: 0.2s -> 0.4s -> 0.8s. This is called exponential backoff.
+    Why double? The server is already struggling. Hitting it again and
+    again at the same speed only makes it worse.
     """
     for attempt in range(1, tries + 1):
         try:
             return func(path)
         except TransientError as err:
             if attempt == tries:
-                log.critical("%d বার চেষ্টার পরেও হলো না — থামছি", tries)
+                log.critical("Still failing after %d tries - stopping", tries)
                 raise
             wait = base * (2 ** (attempt - 1))
-            log.warning("চেষ্টা %d ব্যর্থ (%s) — %.1f সেকেন্ড পরে আবার",
+            log.warning("Attempt %d failed (%s) - retrying in %.1f seconds",
                         attempt, err, wait)
             time.sleep(wait)
 
 
-# ---------- একটা সারিকে যাচাই করা ----------
+# ---------- Check one row ----------
 def parse_row(row):
-    """একটা সারিকে dictionary বানায়, নইলে BadRecordError ছোড়ে।"""
+    """Turn one row into a dictionary, or raise a BadRecordError."""
     if len(row) != len(COLUMNS):
         raise MissingFieldError(
-            f"ঘর থাকার কথা {len(COLUMNS)}টা, পেলাম {len(row)}টা")
+            f"expected {len(COLUMNS)} columns, got {len(row)}")
 
     rec = {}
     for name, value in zip(COLUMNS, row):
         rec[name] = value.strip()
 
     if not rec["order_id"]:
-        raise MissingFieldError("order_id ফাঁকা")
+        raise MissingFieldError("order_id is empty")
 
     try:
         date.fromisoformat(rec["order_date"])
     except ValueError as err:
-        # আসল ভুলটা হারাতে দিচ্ছি না — 'from err' দিয়ে জুড়ে দিলাম
-        raise BadValueError(f"তারিখ পড়া গেল না: {rec['order_date']!r}") from err
+        # 'from err' keeps the original error attached - we do not lose it
+        raise BadValueError(f"bad date: {rec['order_date']!r}") from err
 
     try:
         rec["quantity"] = int(rec["quantity"])
     except ValueError as err:
-        raise BadValueError(f"quantity সংখ্যা না: {rec['quantity']!r}") from err
+        raise BadValueError(f"quantity is not a number: {rec['quantity']!r}") from err
 
     if rec["quantity"] <= 0:
-        raise BadValueError(f"quantity শূন্য বা ঋণাত্মক: {rec['quantity']}")
+        raise BadValueError(f"quantity is zero or negative: {rec['quantity']}")
 
     try:
         rec["amount"] = float(rec["amount"])
     except ValueError as err:
-        raise BadValueError(f"amount সংখ্যা না: {rec['amount']!r}") from err
+        raise BadValueError(f"amount is not a number: {rec['amount']!r}") from err
 
     return rec
 
 
 def main():
-    log.info("pipeline শুরু — উৎস: %s", PATH)
+    log.info("Pipeline started - source: %s", PATH)
 
     rows = with_retry(open_source, PATH)
     header, data_rows = rows[0], rows[1:]
-    log.info("হেডারের ঘর: %s", ", ".join(header))
-    log.info("ফাইল পড়া হলো — %dটা সারি (হেডার বাদে)", len(data_rows))
+    log.info("Header columns: %s", ", ".join(header))
+    log.info("File read - %d rows (without header)", len(data_rows))
 
     records = []
     failures = []
     seen = 0
 
     for offset, row in enumerate(data_rows):
-        line_no = offset + 2                 # হেডার ১ নম্বর লাইন
+        line_no = offset + 2                 # the header is line 1
         try:
             records.append(parse_row(row))
         except BadRecordError as err:
             failures.append((line_no, type(err).__name__, str(err)))
-            log.error("লাইন %d বাদ — %s: %s", line_no, type(err).__name__, err)
+            log.error("Line %d skipped - %s: %s", line_no, type(err).__name__, err)
         except Exception as err:
-            # যেটা ধরার কথা ভাবিনি, সেটাও যেন pipeline না থামায়
+            # a problem we did not expect - it still must not stop the pipeline
             failures.append((line_no, type(err).__name__, str(err)))
-            log.exception("লাইন %d — অপ্রত্যাশিত সমস্যা", line_no)
+            log.exception("Line %d - unexpected problem", line_no)
         else:
-            # else চলে শুধু তখনই, যখন try-তে কোনো ভুল হয়নি
-            log.debug("লাইন %d ঠিক আছে", line_no)
+            # else runs ONLY when try had no error
+            log.debug("Line %d OK", line_no)
         finally:
-            # finally সবসময় চলে — ঠিক হোক, ভুল হোক
+            # finally ALWAYS runs - good row or bad row
             seen = seen + 1
 
-    # seen আর len(data_rows) সবসময় সমান হতে হবে — একটাও সারি যেন হারিয়ে না যায়
+    # seen must always equal the number of rows - no row may disappear
     if seen != len(data_rows):
-        log.critical("গোনায় গণ্ডগোল: দেখলাম %d, থাকার কথা %d", seen, len(data_rows))
+        log.critical("Count mismatch: saw %d, expected %d", seen, len(data_rows))
 
     totals = {}
     for rec in records:
@@ -182,33 +186,34 @@ def main():
 
     grand = round(sum(totals.values()), 2)
 
-    log.info("শেষ — ঠিক %d, বাদ %d, মোট ৳%.2f", len(records), len(failures), grand)
+    log.info("Finished - good %d, skipped %d, total Tk %.2f",
+             len(records), len(failures), grand)
 
-    # ---------- সারাংশ ----------
+    # ---------- Summary ----------
     print()
-    print("=" * 56)
-    print("  ThelaGari pipeline — সারাংশ")
-    print("=" * 56)
-    print(f"  মোট সারি      : {len(data_rows)}")
-    print(f"  হিসাবে ধরা    : {len(records)}")
-    print(f"  বাদ পড়েছে     : {len(failures)}")
-    print(f"  মোট টাকা      : ৳{grand:.2f}")
+    print("=" * 60)
+    print("  ThelaGari pipeline - summary")
+    print("=" * 60)
+    print(f"  Total rows    : {len(data_rows)}")
+    print(f"  Good rows     : {len(records)}")
+    print(f"  Skipped rows  : {len(failures)}")
+    print(f"  Total amount  : Tk {grand:.2f}")
     print()
 
     if failures:
-        print("  যে সারিগুলো বাদ পড়লো")
+        print("  Skipped rows")
         for line_no, kind, why in failures:
-            print(f"    লাইন {line_no:>3}  {kind:<18} {why}")
+            print(f"    line {line_no:>3}  {kind:<18} {why}")
         print()
 
-    print("  payment ধরে হিসাব")
+    print("  Totals by payment")
     for name in sorted(totals):
-        print(f"    {name:<18} ৳{totals[name]:.2f}")
+        print(f"    {name:<18} Tk {totals[name]:.2f}")
     print()
-    print(f"  বিস্তারিত log: {LOGFILE}")
-    print("=" * 56)
+    print(f"  Full log: {LOGFILE}")
+    print("=" * 60)
 
-    # crash না করে ভদ্রভাবে শেষ — কিন্তু ব্যর্থতা থাকলে সেটা জানিয়ে
+    # finish politely, no crash - but say so if something failed
     return 1 if failures else 0
 
 

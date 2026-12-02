@@ -1,0 +1,87 @@
+   ERROR  Line 4 rejected - BadValueError: quantity is not a whole number: '2.5'
+   ERROR  Line 7 rejected - BadValueError: unknown payment method: 'upay'
+   ERROR  Line 9 rejected - DuplicateOrderError: order_id ORD100202 appears twice
+   ERROR  Line 12 rejected - BadValueError: amount is not a number: ''
+   ERROR  Line 16 rejected - BadValueError: bad date: '2026-11-31'
+   ERROR  Line 20 rejected - MissingFieldError: expected 8 columns, got 9
+   ERROR  Line 25 rejected - MissingFieldError: customer_name is empty
+   ERROR  Line 28 rejected - BadValueError: quantity is zero or negative: 0
+============================================================
+  Level 1 - ThelaGari week 3
+============================================================
+  Total rows     : 30
+  Good rows      : 22  (of which cancelled: 2)
+  Rejected rows  : 8
+  Sales amount   : Tk 19564.25   (cancelled not counted)
+
+  Rejected
+    line   4  BadValueError        quantity is not a whole number: '2.5'
+    line   7  BadValueError        unknown payment method: 'upay'
+    line   9  DuplicateOrderError  order_id ORD100202 appears twice
+    line  12  BadValueError        amount is not a number: ''
+    line  16  BadValueError        bad date: '2026-11-31'
+    line  20  MissingFieldError    expected 8 columns, got 9
+    line  25  MissingFieldError    customer_name is empty
+    line  28  BadValueError        quantity is zero or negative: 0
+
+  Sales by payment
+    bkash              Tk 2688.25
+    card               Tk 552.50
+    cash on delivery   Tk 6279.00
+    nagad              Tk 4889.00
+    rocket             Tk 5155.50
+
+  Failure rate   : 26.7%  (limit 5%) -> ABOVE LIMIT - check before publishing
+============================================================
+
+   ERROR  Line 4 rejected - BadValueError: quantity is not a whole number: '2.5'
+   ERROR  Line 7 rejected - BadValueError: unknown payment method: 'upay'
+   ERROR  Line 9 rejected - DuplicateOrderError: order_id ORD100202 appears twice
+   ERROR  Line 12 rejected - BadValueError: amount is not a number: ''
+   ERROR  Line 16 rejected - BadValueError: bad date: '2026-11-31'
+   ERROR  Line 20 rejected - MissingFieldError: expected 8 columns, got 9
+   ERROR  Line 25 rejected - MissingFieldError: customer_name is empty
+   ERROR  Line 28 rejected - BadValueError: quantity is zero or negative: 0
+============================================================
+  Level 2 - same job, built from classes
+============================================================
+  Total rows     : 30
+  Good rows      : 22  (of which cancelled: 2)
+  Rejected rows  : 8
+  Sales amount   : Tk 19564.25   (cancelled not counted)
+
+  Rejected
+    line   4  BadValueError        quantity is not a whole number: '2.5'
+    line   7  BadValueError        unknown payment method: 'upay'
+    line   9  DuplicateOrderError  order_id ORD100202 appears twice
+    line  12  BadValueError        amount is not a number: ''
+    line  16  BadValueError        bad date: '2026-11-31'
+    line  20  MissingFieldError    expected 8 columns, got 9
+    line  25  MissingFieldError    customer_name is empty
+    line  28  BadValueError        quantity is zero or negative: 0
+
+  Sales by payment
+    bkash              Tk 2688.25
+    card               Tk 552.50
+    cash on delivery   Tk 6279.00
+    nagad              Tk 4889.00
+    rocket             Tk 5155.50
+
+  Failure rate   : 26.7%  (limit 5%) -> ABOVE LIMIT - check before publishing
+============================================================
+  CsvLoader     22 rows -> module-05/output/assignment/orders_week3_clean.csv
+  RejectLoader   8 rows -> module-05/output/assignment/rejected_level2.csv
+
+   WARNING  Attempt 1 failed (network drive not available) - retrying in 0.1 s
+   WARNING  Attempt 2 failed (network drive not available) - retrying in 0.2 s
+   ERROR  Line 4 rejected - BadValueError: quantity is not a whole number: '2.5'
+   ERROR  Line 7 rejected - BadValueError: unknown payment method: 'upay'
+   ERROR  Line 9 rejected - DuplicateOrderError: order_id ORD100202 appears twice
+   ERROR  Line 12 rejected - BadValueError: amount is not a number: ''
+   ERROR  Line 16 rejected - BadValueError: bad date: '2026-11-31'
+   ERROR  Line 20 rejected - MissingFieldError: expected 8 columns, got 9
+   ERROR  Line 25 rejected - MissingFieldError: customer_name is empty
+   ERROR  Line 28 rejected - BadValueError: quantity is zero or negative: 0
+  Level 3: 30 rows read after 3 attempts, 22 good rows
+  CsvLoader     22 rows -> module-05/output/assignment/orders_week3_clean.csv
+  JsonLoader    22 rows -> module-05/output/assignment/orders_week3_clean.json

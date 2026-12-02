@@ -75,10 +75,13 @@ module-04/          সপ্তাহ ৪ — dictionary, CSV আর JSON
   solution/         ক্লাসের পরে মেলানোর জন্য
   assignments/      মডিউলের শেষের কাজ
 
-module-05/          সপ্তাহ ৫ — ভাঙা data: exception, logging, retry
-  data/             নোংরা CSV — ২০ সারি, ৬টা ভাঙা
-  starter/          যে ফাইলগুলো আপনি পূরণ করবেন
-  solution/         সমাধান আর নমুনা log
+module-05/          Week 5 — broken data, exceptions, logging, retries, OOP pipelines
+  data/             dirty CSVs (class + assignment)
+  starter/          files you fill in
+  solution/         solutions, expected output, sample log
+  assignments/      the module assignment
+
+> From Module 5 on, all course material is in English.
 ```
 
 ---

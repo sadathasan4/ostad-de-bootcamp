@@ -1,26 +1,26 @@
-2026-11-30 17:44:02  INFO      pipeline শুরু — উৎস: module-05/data/sales_dirty.csv
-2026-11-30 17:44:02  WARNING   চেষ্টা 1 ব্যর্থ (উৎসে পৌঁছানো গেল না) — 0.2 সেকেন্ড পরে আবার
-2026-11-30 17:44:02  WARNING   চেষ্টা 2 ব্যর্থ (উৎসে পৌঁছানো গেল না) — 0.4 সেকেন্ড পরে আবার
-2026-11-30 17:44:03  INFO      হেডারের ঘর: order_id, order_date, customer_name, item_name, quantity, amount, payment, status
-2026-11-30 17:44:03  INFO      ফাইল পড়া হলো — 20টা সারি (হেডার বাদে)
-2026-11-30 17:44:03  DEBUG     লাইন 2 ঠিক আছে
-2026-11-30 17:44:03  DEBUG     লাইন 3 ঠিক আছে
-2026-11-30 17:44:03  DEBUG     লাইন 4 ঠিক আছে
-2026-11-30 17:44:03  ERROR     লাইন 5 বাদ — BadValueError: quantity সংখ্যা না: 'তিন'
-2026-11-30 17:44:03  DEBUG     লাইন 6 ঠিক আছে
-2026-11-30 17:44:03  DEBUG     লাইন 7 ঠিক আছে
-2026-11-30 17:44:03  ERROR     লাইন 8 বাদ — MissingFieldError: order_id ফাঁকা
-2026-11-30 17:44:03  DEBUG     লাইন 9 ঠিক আছে
-2026-11-30 17:44:03  ERROR     লাইন 10 বাদ — MissingFieldError: ঘর থাকার কথা 8টা, পেলাম 7টা
-2026-11-30 17:44:03  DEBUG     লাইন 11 ঠিক আছে
-2026-11-30 17:44:03  DEBUG     লাইন 12 ঠিক আছে
-2026-11-30 17:44:03  ERROR     লাইন 13 বাদ — BadValueError: quantity শূন্য বা ঋণাত্মক: -2
-2026-11-30 17:44:03  DEBUG     লাইন 14 ঠিক আছে
-2026-11-30 17:44:03  ERROR     লাইন 15 বাদ — BadValueError: তারিখ পড়া গেল না: '08/11/2026'
-2026-11-30 17:44:03  DEBUG     লাইন 16 ঠিক আছে
-2026-11-30 17:44:03  ERROR     লাইন 17 বাদ — BadValueError: amount সংখ্যা না: 'N/A'
-2026-11-30 17:44:03  DEBUG     লাইন 18 ঠিক আছে
-2026-11-30 17:44:03  DEBUG     লাইন 19 ঠিক আছে
-2026-11-30 17:44:03  DEBUG     লাইন 20 ঠিক আছে
-2026-11-30 17:44:03  DEBUG     লাইন 21 ঠিক আছে
-2026-11-30 17:44:03  INFO      শেষ — ঠিক 14, বাদ 6, মোট ৳9592.00
+2026-12-02 11:50:42  INFO      Pipeline started - source: module-05/data/sales_dirty.csv
+2026-12-02 11:50:42  WARNING   Attempt 1 failed (could not reach the source) - retrying in 0.2 seconds
+2026-12-02 11:50:42  WARNING   Attempt 2 failed (could not reach the source) - retrying in 0.4 seconds
+2026-12-02 11:50:43  INFO      Header columns: order_id, order_date, customer_name, item_name, quantity, amount, payment, status
+2026-12-02 11:50:43  INFO      File read - 20 rows (without header)
+2026-12-02 11:50:43  DEBUG     Line 2 OK
+2026-12-02 11:50:43  DEBUG     Line 3 OK
+2026-12-02 11:50:43  DEBUG     Line 4 OK
+2026-12-02 11:50:43  ERROR     Line 5 skipped - BadValueError: quantity is not a number: 'three'
+2026-12-02 11:50:43  DEBUG     Line 6 OK
+2026-12-02 11:50:43  DEBUG     Line 7 OK
+2026-12-02 11:50:43  ERROR     Line 8 skipped - MissingFieldError: order_id is empty
+2026-12-02 11:50:43  DEBUG     Line 9 OK
+2026-12-02 11:50:43  ERROR     Line 10 skipped - MissingFieldError: expected 8 columns, got 7
+2026-12-02 11:50:43  DEBUG     Line 11 OK
+2026-12-02 11:50:43  DEBUG     Line 12 OK
+2026-12-02 11:50:43  ERROR     Line 13 skipped - BadValueError: quantity is zero or negative: -2
+2026-12-02 11:50:43  DEBUG     Line 14 OK
+2026-12-02 11:50:43  ERROR     Line 15 skipped - BadValueError: bad date: '08/11/2026'
+2026-12-02 11:50:43  DEBUG     Line 16 OK
+2026-12-02 11:50:43  ERROR     Line 17 skipped - BadValueError: amount is not a number: 'N/A'
+2026-12-02 11:50:43  DEBUG     Line 18 OK
+2026-12-02 11:50:43  DEBUG     Line 19 OK
+2026-12-02 11:50:43  DEBUG     Line 20 OK
+2026-12-02 11:50:43  DEBUG     Line 21 OK
+2026-12-02 11:50:43  INFO      Finished - good 14, skipped 6, total Tk 9592.00

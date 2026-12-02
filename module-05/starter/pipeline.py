@@ -1,22 +1,23 @@
 #!/usr/bin/env python3
 """
-ক্লাস ৯ — ল্যাব
+Class 9 - Lab (starter)
 
-মডিউল ৪-এ আমরা একটা পরিষ্কার ফাইল নিয়ে কাজ করেছি। বাস্তবে ফাইল পরিষ্কার
-আসে না। আজকের ফাইলটায় ২০টা সারির মধ্যে ৬টা ভাঙা — আর প্রতিটা আলাদা
-কারণে।
+In Module 4 we worked with a clean file. Real files are never clean.
+Today's file has 20 rows, and 6 of them are broken - each for a different
+reason.
 
-আজকের pipeline-টার তিনটা শর্ত:
+Today's pipeline has three rules:
 
-  ১. একটা সারি ভাঙা হলেও পুরো প্রোগ্রাম যেন না থামে
-  ২. প্রতিটা ভাঙা সারি log ফাইলে লেখা থাকবে — লাইন নম্বর আর কারণসহ
-  ৩. শেষে crash না করে একটা সারাংশ ছাপাবে
+  1. One broken row must NOT stop the whole program
+  2. Every broken row is written to a log file - with line number and reason
+  3. At the end it prints a summary instead of crashing
 
-চালানোর নিয়ম (repo-র মূল ফোল্ডার থেকে):
+Run it (from the repo's main folder):
 
     python3 module-05/starter/pipeline.py
 
-TODO লেখা জায়গাগুলো আপনি পূরণ করবেন। একটা করে করুন, প্রতিবার চালান।
+Fill in the places marked TODO. Do one step at a time, and run the file
+after every step. The file runs from the start - it just does nothing yet.
 """
 
 import csv
@@ -33,28 +34,30 @@ COLUMNS = ["order_id", "order_date", "customer_name", "item_name",
            "quantity", "amount", "payment", "status"]
 
 
-# ---------- ধাপ ১: নিজের exception বানান ----------
-# কেন নিজের? কারণ "ValueError" শুনে বোঝা যায় না সমস্যাটা data-র, না কোডের।
-# নিজের নাম দিলে except-এ ঠিক জিনিসটাই ধরা যায়।
+# ---------- Step 1: make your own exceptions ----------
+# Why our own? "ValueError" does not tell us if the problem is in the DATA
+# or in our CODE. A clear name lets `except` catch exactly the right thing.
 #
-# ইঙ্গিত:
+# Hint:
 #   class BadRecordError(Exception):
-#       """এই সারিটা নেওয়া যাবে না।"""
+#       """This row cannot be used."""
 #
 #   class MissingFieldError(BadRecordError): ...
 #   class BadValueError(BadRecordError): ...
 #   class TransientError(Exception): ...
 
-# TODO — উপরের চারটা class এখানে লিখুন। লেখার আগ পর্যন্ত নিচের লাইনটা
-# রাখা আছে যাতে ফাইলটা চলে। নিজের TransientError লেখা হলে এটা মুছে দেবেন।
-TransientError = Exception
+# TODO - write the four classes above here.
+# Until you do, these placeholder lines keep the file running.
+# Delete them when your own classes are written.
+BadRecordError = ValueError
+TransientError = OSError
 
 
-# ---------- ধাপ ২: log-এর ব্যবস্থা ----------
+# ---------- Step 2: logging setup ----------
 def setup_logging():
-    """ফাইলে বিস্তারিত, পর্দায় শুধু জরুরিটা।
+    """Full detail in the file, only the important lines on screen.
 
-    ইঙ্গিত:
+    Hint:
         os.makedirs(OUTDIR, exist_ok=True)
         logger = logging.getLogger("thelagari")
         logger.setLevel(logging.DEBUG)
@@ -75,8 +78,9 @@ def setup_logging():
         logger.addHandler(to_screen)
         return logger
 
-    দুইটা level কেন আলাদা? ফাইলে সব থাক — পরে খুঁজতে কাজে দেবে।
-    পর্দায় শুধু যেটা দেখা দরকার। নইলে আসল জিনিস চাপা পড়ে যায়।
+    Why two different levels? The file keeps everything - useful later when
+    you search for a problem. The screen shows only what you must see now,
+    otherwise the important lines get lost.
     """
     # TODO
     os.makedirs(OUTDIR, exist_ok=True)
@@ -86,29 +90,29 @@ def setup_logging():
 log = setup_logging()
 
 
-# ---------- ধাপ ৩: retry আর exponential backoff ----------
-FLAKY = False                  # ধাপ ৩-এ এটা True করবেন
-_attempts_so_far = {"count": 0}        # ডেমোর জন্য, বাস্তবে থাকবে না
+# ---------- Step 3: retry with exponential backoff ----------
+FLAKY = False                          # set this to True in Step 3
+_attempts_so_far = {"count": 0}        # only for the demo - not in real code
 
 
 def open_source(path):
-    """ফাইল পড়ার চেষ্টা। FLAKY = True করলে প্রথম দুইবার ব্যর্থ হবে।
+    """Try to read the file. With FLAKY = True, the first two tries fail.
 
-    বাস্তবে এই জায়গায় থাকে API কল বা database connection — যেটা
-    মাঝেমধ্যে এমনিতেই ব্যর্থ হয়।
+    In real life this is an API call or a database connection, which
+    sometimes fails for a moment and then works again.
     """
     _attempts_so_far["count"] = _attempts_so_far["count"] + 1
     if FLAKY and _attempts_so_far["count"] <= 2:
-        raise TransientError("উৎসে পৌঁছানো গেল না")
+        raise TransientError("could not reach the source")
 
     with open(path, encoding="utf-8", newline="") as fh:
         return list(csv.reader(fh))
 
 
 def with_retry(func, path, tries=4, base=0.2):
-    """ব্যর্থ হলে আবার — প্রতিবার অপেক্ষা দ্বিগুণ।
+    """If it fails, try again - and wait twice as long each time.
 
-    ইঙ্গিত:
+    Hint:
         for attempt in range(1, tries + 1):
             try:
                 return func(path)
@@ -120,39 +124,39 @@ def with_retry(func, path, tries=4, base=0.2):
                 log.warning(...)
                 time.sleep(wait)
 
-    কেন দ্বিগুণ, সমান না? সার্ভার এমনিতেই চাপে আছে। সমান সময় পরপর ধাক্কা
-    দিলে চাপটা আরো বাড়ে।
+    Why double the wait, not the same wait? The server is already
+    struggling. Hitting it again and again at the same speed makes it worse.
     """
     # TODO
     return func(path)
 
 
-# ---------- ধাপ ৪: একটা সারি যাচাই ----------
+# ---------- Step 4: check one row ----------
 def parse_row(row):
-    """সারিটা ঠিক থাকলে dictionary ফেরত দিন, নইলে BadRecordError ছুড়ুন।
+    """If the row is good, return a dictionary. If not, raise BadRecordError.
 
-    যা যা যাচাই করতে হবে:
-      - ঘরের সংখ্যা ৮টা কি না          → MissingFieldError
-      - order_id ফাঁকা কি না            → MissingFieldError
-      - তারিখ YYYY-MM-DD কি না          → BadValueError
-      - quantity সংখ্যা, আর ০-র বেশি    → BadValueError
-      - amount সংখ্যা কি না             → BadValueError
+    What to check:
+      - exactly 8 columns?               -> MissingFieldError
+      - order_id empty?                  -> MissingFieldError
+      - date in YYYY-MM-DD format?       -> BadValueError
+      - quantity a number, and above 0?  -> BadValueError
+      - amount a number?                 -> BadValueError
 
-    ইঙ্গিত — তারিখ যাচাই:
+    Hint - checking the date:
         try:
             date.fromisoformat(rec["order_date"])
         except ValueError as err:
-            raise BadValueError(f"তারিখ পড়া গেল না: {rec['order_date']!r}") from err
+            raise BadValueError(f"bad date: {rec['order_date']!r}") from err
 
-    ওই `from err` অংশটা খেয়াল করুন। ওটা আসল ভুলটা হারাতে দেয় না —
-    traceback-এ দুইটাই দেখা যায়।
+    Look at `from err`. It keeps the original error, so the traceback
+    shows both: your message AND the real cause.
     """
     # TODO
     return {}
 
 
 def main():
-    log.info("pipeline শুরু — উৎস: %s", PATH)
+    log.info("Pipeline started - source: %s", PATH)
 
     rows = with_retry(open_source, PATH)
     header, data_rows = rows[0], rows[1:]
@@ -162,31 +166,31 @@ def main():
     seen = 0
 
     for offset, row in enumerate(data_rows):
-        line_no = offset + 2               # হেডার ১ নম্বর লাইন
+        line_no = offset + 2               # the header is line 1
 
-        # ---------- ধাপ ৫: try / except / else / finally ----------
-        # ইঙ্গিত:
+        # ---------- Step 5: try / except / else / finally ----------
+        # Hint:
         #   try:
         #       records.append(parse_row(row))
         #   except BadRecordError as err:
         #       failures.append((line_no, type(err).__name__, str(err)))
-        #       log.error("লাইন %d বাদ — %s: %s", line_no, type(err).__name__, err)
+        #       log.error("Line %d skipped - %s: %s", line_no, type(err).__name__, err)
         #   except Exception as err:
         #       failures.append((line_no, type(err).__name__, str(err)))
-        #       log.exception("লাইন %d — অপ্রত্যাশিত সমস্যা", line_no)
+        #       log.exception("Line %d - unexpected problem", line_no)
         #   else:
-        #       log.debug("লাইন %d ঠিক আছে", line_no)
+        #       log.debug("Line %d OK", line_no)
         #   finally:
         #       seen = seen + 1
         #
-        # else কখন চলে? যখন try-তে কোনো ভুল হয়নি।
-        # finally কখন চলে? সবসময়।
+        # When does else run?    Only when try had NO error.
+        # When does finally run? ALWAYS.
 
         # TODO
         pass
 
-    # ---------- ধাপ ৬: হিসাব ----------
-    # ইঙ্গিত: মডিউল ৪-এর সেই একই প্যাটার্ন
+    # ---------- Step 6: totals ----------
+    # Hint: the same pattern from Module 4
     #   totals[key] = round(totals.get(key, 0.0) + rec["amount"], 2)
     totals = {}
 
@@ -194,24 +198,24 @@ def main():
 
     grand = round(sum(totals.values()), 2)
 
-    # ---------- ধাপ ৭: সারাংশ ----------
+    # ---------- Step 7: summary ----------
     print()
-    print("=" * 56)
-    print("  ThelaGari pipeline — সারাংশ")
-    print("=" * 56)
-    print(f"  মোট সারি      : {len(data_rows)}")
-    print(f"  হিসাবে ধরা    : {len(records)}")
-    print(f"  বাদ পড়েছে     : {len(failures)}")
-    print(f"  মোট টাকা      : ৳{grand:.2f}")
+    print("=" * 60)
+    print("  ThelaGari pipeline - summary")
+    print("=" * 60)
+    print(f"  Total rows    : {len(data_rows)}")
+    print(f"  Good rows     : {len(records)}")
+    print(f"  Skipped rows  : {len(failures)}")
+    print(f"  Total amount  : Tk {grand:.2f}")
     print()
 
-    # TODO: যে সারিগুলো বাদ পড়লো, সেগুলো ছাপান
-    # TODO: payment ধরে হিসাব ছাপান
+    # TODO: print the skipped rows
+    # TODO: print the totals by payment
 
-    print(f"  বিস্তারিত log: {LOGFILE}")
-    print("=" * 56)
+    print(f"  Full log: {LOGFILE}")
+    print("=" * 60)
 
-    # ব্যর্থতা থাকলে exit code 1 — crash না, কিন্তু চুপচাপও না
+    # failures -> exit code 1. Not a crash, but not silent either.
     return 1 if failures else 0
 
 
@@ -219,19 +223,19 @@ if __name__ == "__main__":
     raise SystemExit(main())
 
 
-# ---------- মিলিয়ে দেখুন ----------
-#   মোট সারি 20  ·  হিসাবে ধরা 14  ·  বাদ 6
-#   মোট টাকা ৳9592.00
+# ---------- Check your answer ----------
+#   Total rows 20  ·  Good 14  ·  Skipped 6
+#   Total amount Tk 9592.00
 #
-#   যে ছয়টা বাদ পড়বে:
-#     লাইন  5  quantity সংখ্যা না: 'তিন'
-#     লাইন  8  order_id ফাঁকা
-#     লাইন 10  ঘর থাকার কথা ৮টা, পেলাম ৭টা
-#     লাইন 13  quantity ঋণাত্মক: -2
-#     লাইন 15  তারিখ পড়া গেল না: '08/11/2026'
-#     লাইন 17  amount সংখ্যা না: 'N/A'
+#   The six skipped rows:
+#     line  5  quantity is not a number: 'three'
+#     line  8  order_id is empty
+#     line 10  expected 8 columns, got 7
+#     line 13  quantity is zero or negative: -2
+#     line 15  bad date: '08/11/2026'
+#     line 17  amount is not a number: 'N/A'
 #
-# ---------- শেষ হলে একটা প্রশ্ন ----------
-# payment ধরে হিসাবের তালিকায় 'rocket' আছে?
-# না থাকলে — কেন নেই? আর সেটা কি একটা সমস্যা?
-# (উত্তরটা ক্লাসে বলবো)
+# ---------- One question when you finish ----------
+# Is 'rocket' in the totals-by-payment list?
+# If not - why not? And is that a problem?
+# (We discuss the answer in class)
