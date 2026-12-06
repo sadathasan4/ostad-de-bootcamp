@@ -1,0 +1,24 @@
+============================================================
+  ThelaGari OOP pipeline - summary
+============================================================
+  Extractor     : CsvExtractor
+  Transformer   : SalesTransformer
+  Loaders       : CsvLoader, JsonLoader
+
+  Rows read     : 20
+  Good rows     : 14
+  Rejected rows : 6
+  Total amount  : Tk 9592.00
+
+  Rejected
+    line   5  quantity is not a number: 'three'
+    line   8  order_id is empty
+    line  10  expected 8 columns, got 7
+    line  13  quantity is zero or negative: -2
+    line  15  bad date: '08/11/2026'
+    line  17  amount is not a number: 'N/A'
+
+  Written
+     14 rows -> module-05/output/orders_clean.csv
+     14 rows -> module-05/output/orders_clean.json
+============================================================

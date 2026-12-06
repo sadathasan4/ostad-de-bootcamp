@@ -1,0 +1,21 @@
+order_id,order_date,customer_name,item_name,quantity,amount,payment,status
+ORD100101,2026-11-02,Rahim Uddin,Miniket Chal 5kg,2,1240.50,bkash,delivered
+ORD100102,2026-11-02,Nusrat Akter,Soybean Oil 2L,1,350.00,nagad,delivered
+ORD100103,2026-11-03,Tanvir Hossain,Dim 12pc,3,441.75,cash on delivery,delivered
+ORD100104,2026-11-03,Sumaiya Khan,Ilish 1kg,three,1520.00,bkash,delivered
+ORD100105,2026-11-04,Rakib Mia,Broiler Murgi 1kg,4,812.00,card,delivered
+ORD100106,2026-11-04,Mim Begum,Alu 2kg,2,138.50,bkash,delivered
+,2026-11-05,Fahim Ahmed,Chaa Pata 400g,1,232.25,rocket,delivered
+ORD100108,2026-11-05,Jannat Islam,Doodh 1L,6,558.00,nagad,delivered
+ORD100109,2026-11-06,Sabbir Rahman,Peyaj 1kg,3,219.75,cash on delivery
+ORD100110,2026-11-06,Afsana Chowdhury,Apel 1kg,2,1105.00,bkash,delivered
+ORD100111,2026-11-07,Imran Hossain,Miniket Chal 5kg,1,620.25,nagad,delivered
+ORD100112,2026-11-07,Sharmin Akter,Doodh 1L,-2,186.00,bkash,delivered
+ORD100113,2026-11-08,Kamal Uddin,Dim 12pc,2,294.50,card,delivered
+ORD100114,08/11/2026,Rehana Begum,Alu 2kg,3,207.75,nagad,delivered
+ORD100115,2026-11-09,Masud Rana,Soybean Oil 2L,2,700.00,bkash,delivered
+ORD100116,2026-11-09,Taslima Khatun,Broiler Murgi 1kg,1,N/A,rocket,delivered
+ORD100117,2026-11-10,Shahin Alam,Peyaj 1kg,2,146.50,cash on delivery,delivered
+ORD100118,2026-11-10,Nasrin Sultana,Ilish 1kg,1,1480.00,card,delivered
+ORD100119,2026-11-11,Jahid Hasan,Chaa Pata 400g,2,464.50,nagad,delivered
+ORD100120,2026-11-11,Ruma Akter,Miniket Chal 5kg,2,1240.50,bkash,delivered

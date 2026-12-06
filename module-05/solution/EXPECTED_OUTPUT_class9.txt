@@ -1,0 +1,33 @@
+   WARNING  Attempt 1 failed (could not reach the source) - retrying in 0.2 seconds
+   WARNING  Attempt 2 failed (could not reach the source) - retrying in 0.4 seconds
+   ERROR  Line 5 skipped - BadValueError: quantity is not a number: 'three'
+   ERROR  Line 8 skipped - MissingFieldError: order_id is empty
+   ERROR  Line 10 skipped - MissingFieldError: expected 8 columns, got 7
+   ERROR  Line 13 skipped - BadValueError: quantity is zero or negative: -2
+   ERROR  Line 15 skipped - BadValueError: bad date: '08/11/2026'
+   ERROR  Line 17 skipped - BadValueError: amount is not a number: 'N/A'
+
+============================================================
+  ThelaGari pipeline - summary
+============================================================
+  Total rows    : 20
+  Good rows     : 14
+  Skipped rows  : 6
+  Total amount  : Tk 9592.00
+
+  Skipped rows
+    line   5  BadValueError      quantity is not a number: 'three'
+    line   8  MissingFieldError  order_id is empty
+    line  10  MissingFieldError  expected 8 columns, got 7
+    line  13  BadValueError      quantity is zero or negative: -2
+    line  15  BadValueError      bad date: '08/11/2026'
+    line  17  BadValueError      amount is not a number: 'N/A'
+
+  Totals by payment
+    bkash              Tk 4424.50
+    card               Tk 2586.50
+    cash on delivery   Tk 588.25
+    nagad              Tk 1992.75
+
+  Full log: module-05/output/pipeline.log
+============================================================
