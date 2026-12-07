@@ -1,0 +1,68 @@
+# Exactly what the terminal prints for:
+#     python module-06/solution/etl.py --log-level DEBUG
+# (timestamps in the log file will differ; screen output has none)
+
+   INFO     ThelaGari ETL 1.0.0 starting
+   DEBUG    .env: python-dotenv
+   DEBUG    API key: sk-demo...3f9a
+   DEBUG    --- settings, and where each one came from ---
+   DEBUG        dest         module-06/output/clean.csv          <- config.yaml
+   DEBUG        log_file     module-06/output/etl.log            <- config.yaml
+   DEBUG        log_level    DEBUG                               <- command line
+   DEBUG        min_amount   0.0                                 <- config.yaml
+   DEBUG        retries      4                                   <- config.yaml
+   DEBUG        source       module-06/data/sales_dirty.csv      <- config.yaml
+   WARNING  attempt 1 failed (could not reach the source) — retrying in 0.2s
+   WARNING  attempt 2 failed (could not reach the source) — retrying in 0.4s
+   INFO     read 20 rows (excluding the header)
+   DEBUG    header: order_id, order_date, customer_name, item_name, quantity, amount, payment, status
+   DEBUG    line 2 ok
+   DEBUG    line 3 ok
+   DEBUG    line 4 ok
+   ERROR    line 5 dropped — BadValueError: quantity is not a number: 'তিন'
+   DEBUG    line 6 ok
+   DEBUG    line 7 ok
+   ERROR    line 8 dropped — MissingFieldError: order_id is empty
+   DEBUG    line 9 ok
+   ERROR    line 10 dropped — MissingFieldError: expected 8 fields, got 7
+   DEBUG    line 11 ok
+   DEBUG    line 12 ok
+   ERROR    line 13 dropped — BadValueError: quantity is zero or negative: -2
+   DEBUG    line 14 ok
+   ERROR    line 15 dropped — BadValueError: bad date: '08/11/2026'
+   DEBUG    line 16 ok
+   ERROR    line 17 dropped — BadValueError: amount is not a number: 'N/A'
+   DEBUG    line 18 ok
+   DEBUG    line 19 ok
+   DEBUG    line 20 ok
+   DEBUG    line 21 ok
+   INFO     wrote 14 rows to module-06/output/clean.csv
+   INFO     done — kept 14, dropped 6, skipped 0, total 9592.00
+
+============================================================
+  ThelaGari ETL — summary
+============================================================
+  source           : module-06/data/sales_dirty.csv
+  destination      : module-06/output/clean.csv
+  rows read        : 20
+  kept             : 14
+  dropped (broken) : 6
+  skipped (filter) : 0
+  total            : BDT 9592.00
+
+  dropped rows
+    line   5  BadValueError      quantity is not a number: 'তিন'
+    line   8  MissingFieldError  order_id is empty
+    line  10  MissingFieldError  expected 8 fields, got 7
+    line  13  BadValueError      quantity is zero or negative: -2
+    line  15  BadValueError      bad date: '08/11/2026'
+    line  17  BadValueError      amount is not a number: 'N/A'
+
+  totals by payment method
+    bkash              BDT 4424.50
+    card               BDT 2586.50
+    cash on delivery   BDT 588.25
+    nagad              BDT 1992.75
+
+  full log: module-06/output/etl.log
+============================================================
