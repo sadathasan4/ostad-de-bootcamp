@@ -33,7 +33,33 @@ module-06/
   solution/etl.py    the finished config-driven CLI
   solution/EXPECTED_OUTPUT.txt
   assignments/       the assignment, a starter, and instructor answers
+  project/           Project 1 — the CSV cleaning CLI tool
+    PROJECT_BRIEF.md the spec, the rubric, and the self-check numbers
+    README.md        the reference README — the standard yours must match
+    clean_retail.py  reference solution: the CLI
+    rules.py         reference solution: what good data is
+    outputs.py       reference solution: the four output files
+    tests/           20 tests that run in 4 ms
+    starter/         scaffold to copy into your own repo
 ```
+
+---
+
+## Class 2 — Project 1
+
+`project/PROJECT_BRIEF.md` is the full spec. One messy retail CSV in,
+four files out — clean rows, rejected rows with reasons, a log, and a
+JSON summary — packaged as a documented GitHub repository.
+
+```bash
+cd module-06/project
+pip install -r requirements.txt
+python clean_retail.py
+python -m unittest discover -s tests -v
+```
+
+Expect **325 = 280 + 45**, balanced, and a clean total of
+**BDT 259,241.25**.
 
 ---
 
