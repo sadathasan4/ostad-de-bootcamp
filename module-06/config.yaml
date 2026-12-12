@@ -1,0 +1,28 @@
+# ThelaGari ETL — default settings
+#
+# Everything in here is a DEFAULT. Anyone can override it from the
+# command line without editing this file. That is the whole point:
+# the code stops changing, only the settings do.
+#
+# No passwords, keys or tokens in this file — it is committed to git.
+# Those go in .env , which is NOT committed.
+
+paths:
+  source: module-06/data/sales_dirty.csv
+  dest: module-06/output/clean.csv
+  log_file: module-06/output/etl.log
+
+run:
+  log_level: INFO        # DEBUG | INFO | WARNING | ERROR
+  min_amount: 0.0        # skip rows below this amount
+  retries: 4
+
+columns:
+  - order_id
+  - order_date
+  - customer_name
+  - item_name
+  - quantity
+  - amount
+  - payment
+  - status

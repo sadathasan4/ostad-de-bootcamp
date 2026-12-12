@@ -9,3 +9,9 @@ __pycache__/
 module-04/output/
 week-*/output/
 module-05/output/
+module-06/output/
+
+# secrets — .env থাকে শুধু নিজের মেশিনে, GitHub-এ কখনো না
+.env
+*.env
+!.env.example

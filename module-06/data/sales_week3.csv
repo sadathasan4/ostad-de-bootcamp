@@ -1,0 +1,25 @@
+order_id,order_date,customer_name,item_name,quantity,amount,payment,status
+ORD200201,2026-11-16,Rahim Uddin,Miniket Chal 5kg,2,1240.50,bkash,delivered
+ORD200202,2026-11-16,Nusrat Akter,Doodh 1L,4,372.00,nagad,delivered
+ORD200203,2026-11-16,Tanvir Hossain,Ilish 1kg,1,1520.00,card,delivered
+ORD200204,2026-11-17,Sumaiya Khan,Alu 2kg,3,207.75,bkash,delivered
+ORD200205,2026-11-17,Rakib Mia,Miniket Chal 5kg,1,620.25,cash on delivery,delivered
+ORD200206,2026-11-17,Mim Begum,Dim 12pc,2,294.50,bkash,cancelled
+ORD200207,2026-11-18,Fahim Ahmed,Broiler Murgi 1kg,2,406.00,rocket,delivered
+ORD200208,2026-11-18,Jannat Islam,Soybean Oil 2L,1,350.00,nagad,delivered
+ORD200209,2026-11-18,Sabbir Rahman,Peyaj 1kg,five,146.50,card,delivered
+ORD200210,2026-11-19,Afsana Chowdhury,Miniket Chal 5kg,3,1860.75,bkash,delivered
+ORD200211,2026-11-19,Imran Hossain,Chaa Pata 400g,2,464.50,nagad,delivered
+,2026-11-19,Sharmin Akter,Doodh 1L,1,93.00,bkash,delivered
+ORD200213,2026-11-20,Kamal Uddin,Apel 1kg,2,1105.00,card,delivered
+ORD200214,20-11-2026,Rehana Begum,Alu 2kg,1,69.25,nagad,delivered
+ORD200215,2026-11-20,Masud Rana,Ilish 1kg,2,3040.00,bkash,delivered
+ORD200216,2026-11-21,Taslima Khatun,Dim 12pc,0,147.25,rocket,delivered
+ORD200217,2026-11-21,Shahin Alam,Miniket Chal 5kg,1,620.25,cash on delivery,delivered
+ORD200218,2026-11-21,Nasrin Sultana,Broiler Murgi 1kg,1,203.00,card,delivered
+ORD200219,2026-11-22,Jahid Hasan,Soybean Oil 2L,3,1050.00,nagad,delivered
+ORD200220,2026-11-22,Ruma Akter,Peyaj 1kg,2,ninety,bkash,delivered
+ORD200221,2026-11-22,Rahim Uddin,Doodh 1L,2,186.00,bkash,delivered
+ORD200222,2026-11-23,Nusrat Akter,Chaa Pata 400g,1,232.25,nagad,delivered
+ORD200223,2026-11-23,Tanvir Hossain,Miniket Chal 5kg,2,1240.50,card
+ORD200224,2026-11-23,Sumaiya Khan,Apel 1kg,1,552.50,bkash,delivered

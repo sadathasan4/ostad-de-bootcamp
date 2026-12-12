@@ -1,0 +1,2 @@
+# Pinned, so every machine runs the same code.
+PyYAML==6.0.2

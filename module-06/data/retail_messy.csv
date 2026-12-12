@@ -1,0 +1,326 @@
+order_id,order_date,store,customer_name,sku,product,category,quantity,unit_price,amount,payment,status
+ORD30054,2026-11-27,Uttara,Nasrin Sultana,SKU-1011,Dahi 500g,Dairy,1,125.00,125.00,bkash,delivered
+ORD30262,2026-11-11,Sylhet,Imran Hossain,SKU-1006,Alu 2kg,Vegetable,5,69.25,346.25,rocket,delivered
+ORD30042,2026-11-15,Mirpur,Nasrin Sultana,SKU-1011,Dahi 500g,Dairy,1,125.00,125.00,rocket,delivered
+ORD30307,2026-12-28,Dhanmondi,Shahin Alam,SKU-1012,Rui Mach 1kg,Fish,2,480.00,960.00,rocket,delivered
+ORD30168,2026-11-01,Uttara,Mim Begum,SKU-1008,Doodh 1L,Dairy,2,93.00,186.00,cash on delivery,returned
+ORD30249,26-Dec-2026,Sylhet,Shahin Alam,SKU-1006,Alu 2kg,Vegetable,2,69.25,138.50,card,delivered
+ORD30228,2026-11-05,Sylhet,Fahim Ahmed,SKU-1012,Rui Mach 1kg,Fish,1,480.00,480.00,cash on delivery,delivered
+ORD30273,2026-12-22,Sylhet,Imran Hossain,SKU-1007,Chaa Pata 400g,Grocery,2,232.25,464.50,rocket,delivered
+ORD30055,2026-12-28,Gulshan,Ruma Akter,SKU-1009,Peyaj 1kg,Vegetable,3,73.25,219.75,cash on delivery,delivered
+ORD30211,2026-12-16,Sylhet,Mim Begum,SKU-1002,Soybean Oil 2L,Grocery,1,350.00,350.00,card,delivered
+ORD30207,2026-12-12,Gulshan,Nasrin Sultana,SKU-1008,Doodh 1L,Dairy,2,93.00,186.00,nagad,delivered
+ORD30102,2026-11-19,Sylhet,Sabbir Rahman,SKU-1005,Broiler Murgi 1kg,Meat,1,203.00,203.00,rocket,delivered
+ORD30152,2026-11-13,Chattogram,Jahid Hasan,SKU-1008,Doodh 1L,Dairy,1,93.00,93.00,bkash,delivered
+ORD30261,2026-12-10,Chattogram,Kamal Uddin,SKU-1008,Doodh 1L,Dairy,1,93.00,93.00,card,cancelled
+ORD30288,2026-11-09,Dhanmondi,Sumaiya Khan,SKU-1012,Rui Mach 1kg,Fish,3,480.00,2880.00,rocket,delivered
+ORD30018,2026-11-19,Mirpur,Sabbir Rahman,SKU-1008,Doodh 1L,Dairy,3,93.00,BDT 279.00,card,delivered
+ORD30250,27/11/2026,Mirpur,Shahin Alam,SKU-1009,Peyaj 1kg,Vegetable,2,73.25,146.50,bkash,returned
+ORD30291,2026-12-12,Uttara,  Nusrat Akter ,SKU-1003, Dim 12pc,Grocery,5,147.25,736.25,cash on delivery,delivered
+ORD30257,2026-12-06,Chattogram,Jahid Hasan,SKU-1009,Peyaj 1kg,Vegetable,5,73.25,366.25,nagad,delivered
+ORD30100,2026-11-17,Sylhet,Rehana Begum,SKU-1010,Apel 1kg,Fruit,N/A,552.50,552.50,cash on delivery,cancelled
+,2026-12-24,Mirpur,Jannat Islam,SKU-1004,Ilish 1kg,Fish,2,1520.00,3040.00,nagad,delivered
+ORD30226,2026-11-03,Sylhet,Afsana Chowdhury,SKU-1008,Doodh 1L,Dairy,1,93.00,93.00,cash on delivery,cancelled
+ORD30258,2026-11-07,Mirpur,Nadia Haque,SKU-1002,Soybean Oil 2L,Grocery,4,350.00,1400.00,card,delivered
+ORD30263,2026-12-12,Dhanmondi,Sharmin Akter,SKU-1001,Miniket Chal 5kg,Grocery,3,620.25,1860.75,cash on delivery,cancelled
+ORD30131,20/12/2026,Dhanmondi,Jahid Hasan,SKU-1010,Apel 1kg,Fruit,3,552.50,1657.50,rocket,delivered
+ORD30132,2026-11-21,Uttara,Jannat Islam,SKU-1011,Dahi 500g,Dairy,1,125.00,125.00,card,delivered
+ORD30103,2026-12-20,Uttara,Kamal Uddin,SKU-1003,Dim 12pc,Grocery,2,147.25,Tk 294.50,rocket,delivered
+ORD30175,2026-12-08,Gulshan,Rakib Mia,SKU-1011,Dahi 500g,dairy,1,125.00,125.00,NAGAD,delivered
+ORD30319,2026-12-12,Chattogram,Jannat Islam,SKU-1005,Broiler Murgi 1kg,Meat,2,203.00,406.00,bkash,delivered
+ORD30202,2026-11-07,Sylhet,Taslima Khatun,SKU-1007,Chaa Pata 400g,Grocery,4,232.25,929.00,rocket,delivered
+ORD30313,06/12/2026,Uttara,Fahim Ahmed,SKU-1011,Dahi 500g,Dairy,5,125.00,625.00,card,delivered
+ORD30194,2026-11-27,Uttara,Ruma Akter,SKU-1002,Soybean Oil 2L,Grocery,2,350.00,700.00,card,delivered
+ORD30040,2026-11-13,Sylhet,Sabbir Rahman,SKU-1007,Chaa Pata 400g,Grocery,2,232.25,464.50,cash on delivery,delivered
+ORD30251,2026-12-28,Mirpur,Kamal Uddin,SKU-1010,Apel 1kg,Fruit,1,552.50,552.50,rocket,delivered
+ORD30088,2026-11-05,Gulshan,Nusrat Akter,SKU-1007,Chaa Pata 400g,Grocery,3,232.25,696.75,card,returned
+ORD30135,2026-12-24,Sylhet,Imran Hossain,SKU-1005,Broiler Murgi 1kg,Meat,1,203.00,203.00,card,delivered
+ORD30299,2026-12-20,Mirpur,Rakib Mia,SKU-1005,Broiler Murgi 1kg,Meat,3,203.00,609.00,cash on delivery,delivered
+ORD30146,2026-11-07,Gulshan,Tanvir Hossain,SKU-1007,Chaa Pata 400g,Grocery,5,232.25,1161.25,cash on delivery,delivered
+ORD30083,2026-12-28,Uttara,Nasrin Sultana,SKU-1009,Peyaj 1kg,Vegetable,3,73.25,BDT 219.75,rocket,delivered
+ORD30294,2026-11-15,Mirpur,Afsana Chowdhury,SKU-1010,Apel 1kg,Fruit,5,552.50,2762.50,cash on delivery,delivered
+ORD30022,23-Nov-2026,Uttara,Sabbir Rahman,SKU-1008,Doodh 1L,Dairy,2,93.00,186.00,bkash,delivered
+ORD30050,2026-11-23,Sylhet,Mim Begum,SKU-1005,Broiler Murgi 1kg,Meat,5,203.00,1015.00,rocket,delivered
+ORD30067,2026-12-12,Uttara,Masud Rana,SKU-1010,Apel 1kg,Fruit,1,552.50,Tk 552.50,card,delivered
+ORD30187,2026-12-20,Chattogram,Rehana Begum,SKU-1009,Peyaj 1kg,Vegetable,3,73.25,219.75,cash on delivery,delivered
+ORD30072,2026-11-17,Chattogram,Jahid Hasan,SKU-1010,Apel 1kg,Fruit,2,552.50,"1,105.00",rocket,delivered
+ORD30292,2026-11-13,Dhanmondi,Fahim Ahmed,SKU-1003,Dim 12pc,Grocery,1,147.25,147.25,nagad,delivered
+ORD30039,2026-12-12,Dhanmondi,Sharmin Akter,SKU-1002,Soybean Oil 2L,Grocery,3,350.00,1050.00,rocket,cancelled
+ORD30282,2026-11-03,Sylhet,Taslima Khatun,SKU-1008,Doodh 1L,DAIRY,2,93.00,186.00,CARD,cancelled
+ORD30186,2026-11-19,Chattogram,Rahim Uddin,SKU-1010,Apel 1kg,fruit,2,552.50,1105.00,CARD,delivered
+ORD30015,2026-12-16,Dhanmondi,Nasrin Sultana,SKU-1003,Dim 12pc,Grocery,5,147.25,Tk 736.25,cash on delivery,delivered
+ORD30233,2026-12-10,Mirpur,Nadia Haque,SKU-1004,Ilish 1kg,Fish,2,1520.00,3040.00,bkash,returned
+ORD30259,2026-12-08,Uttara,Taslima Khatun,SKU-1003,Dim 12pc,Grocery,1,147.25,147.25,cash on delivery,delivered
+ORD30028,2026-11-01,Gulshan,Sharmin Akter,SKU-1003,Dim 12pc,Grocery,3,147.25,441.75,nagad,returned
+ORD30195,2026-12-28,Gulshan,Sabbir Rahman,SKU-1009,Peyaj 1kg,Vegetable,3,73.25,219.75,nagad,delivered
+ORD30170,2026-11-03,Chattogram,  Rahim Uddin ,SKU-1012, Rui Mach 1kg,Fish,2,480.00,960.00,rocket,cancelled
+ORD30256,2026-11-05,Mirpur,Mim Begum,SKU-1008,Doodh 1L,Dairy,1,93.00,93.00,rocket,delivered
+,2026-11-19,Uttara,Rehana Begum,SKU-1006,Alu 2kg,Vegetable,3,69.25,207.75,rocket,delivered
+ORD30188,2026-11-21,Dhanmondi,Tanvir Hossain,SKU-1007,Chaa Pata 400g,Grocery,3,232.25,696.75,nagad,delivered
+ORD30091,2026-12-08,Gulshan,Rahim Uddin,SKU-1011,Dahi 500g,Dairy,2,125.00,250.00,nagad,delivered
+ORD30225,2026-12-02,Uttara,Jahid Hasan,SKU-1006,Alu 2kg,Vegetable,1,69.25,69.25,card,delivered
+ORD30243,2026-12-20,Mirpur,Shahin Alam,SKU-1008,Doodh 1L,Dairy,1,93.00,93.00,rocket,delivered
+ORD30125,2026-12-14,Sylhet,Sharmin Akter,SKU-1011,Dahi 500g,Dairy,3,125.00,375.00,card,cancelled
+ORD30142,2026-11-03,Dhanmondi,Masud Rana,SKU-1007,Chaa Pata 400g,Grocery,1,232.25,232.25,bkash,delivered
+ORD30241,2026-12-18,Sylhet,Imran Hossain,SKU-1010,Apel 1kg,Fruit,1,?,552.50,bkash,delivered
+ORD30269,2026-12-18,Sylhet,Fahim Ahmed,SKU-1010,Apel 1kg,Fruit,2,552.50,1105.00,bkash,delivered
+ORD30317,2026-12-10,Dhanmondi,  Shahin Alam ,SKU-1010, Apel 1kg,Fruit,1,552.50,552.50,bkash,delivered
+ORD30030,2026-11-03,Mirpur,Arif Chowdhury,SKU-1007,Chaa Pata 400g,Grocery,1,232.25,232.25,card,returned
+ORD30047,2026-12-20,Dhanmondi,Afsana Chowdhury,SKU-1012,Rui Mach 1kg,Fish,2,480.00,960.00,card,delivered
+ORD30087,2026-12-04,Chattogram,Taslima Khatun,SKU-1001,Miniket Chal 5kg,Grocery,2,620.25,1240.50,rocket,delivered
+ORD30183,2026-12-16,Dhanmondi,Mim Begum,SKU-1002,Soybean Oil 2L,Grocery,5,350.00,1750.00,card,delivered
+ORD30121,2026-12-10,Dhanmondi,Rakib Mia,SKU-1001,Miniket Chal 5kg,Grocery,5,620.25,3101.25,cash on delivery,delivered
+ORD30081,2026-12-26,Sylhet,Jahid Hasan,SKU-1001,Miniket Chal 5kg,Grocery,two,620.25,620.25,card,delivered
+ORD30190,2026-11-23,Mirpur,Rahim Uddin,SKU-1009,Peyaj 1kg,Vegetable,1,73.25,73.25,cash on delivery,delivered
+ORD30070,15-Nov-2026,Uttara,Jannat Islam,SKU-1011,Dahi 500g,Dairy,2,125.00,250.00,rocket,delivered
+ORD30161,2026-12-22,Uttara,Jahid Hasan,SKU-1008,Doodh 1L,Dairy,2,93.00,186.00,card,delivered
+ORD30054,2026-11-27,Uttara,Nasrin Sultana,SKU-1011,Dahi 500g,Dairy,1,125.00,125.00,bkash,delivered
+ORD30169,2026-12-02,Sylhet,Ruma Akter,SKU-1006,Alu 2kg,Vegetable,1,69.25,69.25,bkash,delivered
+ORD30189,2026-12-22,Gulshan,Masud Rana,SKU-1004,Ilish 1kg,Fish,2,1520.00,3040.00,nagad,cancelled
+ORD30318,2026-11-11,Sylhet,Tanvir Hossain,SKU-1011,Dahi 500g,Dairy,3,125.00,375.00,rocket,delivered
+ORD30290,2026-11-11,Sylhet,Fahim Ahmed,SKU-1003,Dim 12pc,Grocery,2,147.25,294.50,rocket,delivered
+ORD30041,2026-12-14,Uttara,Afsana Chowdhury,SKU-1005,Broiler Murgi 1kg,Meat,2,203.00,406.00,nagad,delivered
+ORD30268,2026-11-17,Uttara,Rehana Begum,SKU-1007,Chaa Pata 400g,Grocery,1,232.25,232.25,nagad,delivered
+ORD30064,2026-11-09,Uttara,Nasrin Sultana,SKU-1009,Peyaj 1kg,VEGETABLE,4,73.25,293.00,Card,delivered
+,2026-12-02,Sylhet,Sabbir Rahman,SKU-1008,Doodh 1L,Dairy,2,93.00,186.00,rocket,delivered
+ORD30020,2026-11-21,Uttara,Mim Begum,SKU-1012,Rui Mach 1kg,Fish,1,480.00,480.00,bkash,delivered
+ORD30185,2026-12-18,Mirpur,Sharmin Akter,SKU-1003,Dim 12pc,Grocery,1,147.25,147.25,cash on delivery,returned
+ORD30270,2026-11-19,Dhanmondi,Rahim Uddin,SKU-1007,Chaa Pata 400g,Grocery,4,232.25,929.00,bkash,delivered
+ORD30097,14-Dec-2026,Mirpur,Kamal Uddin,SKU-1004,Ilish 1kg,Fish,2,1520.00,3040.00,nagad,returned
+ORD30238,2026-11-15,Mirpur,Nadia Haque,SKU-1010,Apel 1kg,Fruit,2,552.50,1105.00,card,delivered
+ORD30021,2026-12-22,Gulshan,Sharmin Akter,SKU-1011,Dahi 500g,Dairy,5,125.00,625.00,cash on delivery,delivered
+,2026-12-08,Uttara,Kamal Uddin,SKU-1009,Peyaj 1kg,Vegetable,3,73.25,219.75,rocket,delivered
+ORD30312,05-Nov-2026,Mirpur,Nadia Haque,SKU-1005,Broiler Murgi 1kg,Meat,2,203.00,406.00,rocket,delivered
+ORD30196,2026-11-01,Uttara,Jahid Hasan,SKU-1010,Apel 1kg,Fruit,2,552.50,1105.00,card,delivered
+ORD30108,2026-11-25,Dhanmondi,Shahin Alam,SKU-1003,Dim 12pc,Grocery,1,147.25,147.25,card,returned
+ORD30032,2026-11-05,Dhanmondi,Ruma Akter,SKU-1007,Chaa Pata 400g,Grocery,1,232.25,232.25,bkash,delivered
+ORD30300,2026-11-21,Dhanmondi,Jahid Hasan,SKU-1001,Miniket Chal 5kg,Grocery,2,620.25,1240.50,bkash,returned
+ORD30235,2026-12-12,Dhanmondi,Nusrat Akter,SKU-1011,Dahi 500g,Dairy,3,125.00,375.00,bkash,delivered
+ORD30204,2026-11-09,Mirpur,Masud Rana,SKU-1006,Alu 2kg,Vegetable,2,69.25,138.50,card,returned
+ORD30180,2026-11-13,Mirpur,Rahim Uddin,SKU-1007,Chaa Pata 400g,Grocery,3,232.25,696.75,nagad,delivered
+ORD30285,2026-12-06,Uttara,Shahin Alam,SKU-1004,Ilish 1kg,Fish,2,1520.00,3040.00,bkash,delivered
+ORD30295,2026-12-16,Uttara,Tanvir Hossain,SKU-1006,Alu 2kg,Vegetable,2,69.25,138.50,cash on delivery,cancelled
+ORD30157,18-Dec-2026,Chattogram,Rehana Begum,SKU-1001,Miniket Chal 5kg,Grocery,5,620.25,3101.25,card,delivered
+ORD30311,2026-12-04,Uttara,Shahin Alam,SKU-1001,Miniket Chal 5kg,Grocery,2,620.25,1240.50,cash on delivery,cancelled
+ORD30251,2026-12-28,Mirpur,Kamal Uddin,SKU-1010,Apel 1kg,Fruit,1,552.50,552.50,rocket,delivered
+ORD30210,2026-11-15,Chattogram,Sabbir Rahman,SKU-1007,Chaa Pata 400g,Grocery,3,232.25,696.75,rocket,delivered
+ORD30230,2026-11-07,Dhanmondi,Rehana Begum,SKU-1001,Miniket Chal 5kg,Grocery,3,620.25,1860.75,rocket,cancelled
+ORD30023,2026-12-24,Uttara,Shahin Alam,SKU-1011,Dahi 500g,Dairy,-2,125.00,250.00,cash on delivery,delivered
+ORD30275,2026-12-24,Dhanmondi,Rahim Uddin,SKU-1002,Soybean Oil 2L,Grocery,2,350.00,700.00,bkash,delivered
+ORD30182,2026-11-15,Dhanmondi,Nasrin Sultana,SKU-1003,Dim 12pc,Grocery,5,147.25,736.25,cash on delivery,returned
+ORD30045,2026-12-18,Gulshan,Rakib Mia,SKU-1004,Ilish 1kg,Fish,5,1520.00,7600.00,bkash,delivered
+ORD30140,2026-11-01,Gulshan,Afsana Chowdhury,SKU-1007,Chaa Pata 400g,Grocery,3,232.25,696.75,card,cancelled
+ORD30254,2026-11-03,Dhanmondi,Nusrat Akter,SKU-1004,Ilish 1kg,Fish,1,1520.00,"1,520.00",bkash,delivered
+ORD30001,2026-12-02,Sylhet,Sharmin Akter,SKU-1005,Broiler Murgi 1kg,Meat,3,203.00,609.00,card,delivered
+ORD30173,2026-12-06,Uttara,Tanvir Hossain,SKU-1003,Dim 12pc,Grocery,3,147.25,441.75,rocket,delivered
+ORD30297,2026-12-18,Chattogram,Fahim Ahmed,SKU-1011,Dahi 500g,Dairy,4,125.00,500.00,rocket,delivered
+ORD30229,2026-12-06,Chattogram,Shahin Alam,SKU-1005,Broiler Murgi 1kg,Meat,2,203.00,406.00,bkash,delivered
+ORD30094,2026-11-11,Uttara,Sumaiya Khan,SKU-1004,Ilish 1kg,Fish,2,1520.00,4256.00,bkash,delivered
+ORD30181,2026-12-14,Mirpur,Taslima Khatun,SKU-1011,Dahi 500g,Dairy,1,125.00,125.00,card,cancelled
+ORD30031,2026-12-04,Chattogram,Taslima Khatun,SKU-1009,Peyaj 1kg,Vegetable,2,73.25,109.88,card,delivered
+ORD30078,2026-11-23,Chattogram,Jahid Hasan,SKU-1004,Ilish 1kg,Fish,1,1520.00,1520.00,bkash,delivered
+ORD30011,2026-12-12,Uttara,Nusrat Akter,SKU-1010,Apel 1kg,Fruit,3,552.50,1657.50,nagad,delivered
+ORD30160,2026-11-21,Dhanmondi,Arif Chowdhury,SKU-1008,Doodh 1L,Dairy,3,93.00,279.00,cash on delivery,delivered
+ORD30046,2026-11-19,Uttara,  Nasrin Sultana ,SKU-1010, Apel 1kg,Fruit,1,552.50,552.50,rocket,delivered
+ORD30308,2026-11-01,Chattogram,Ruma Akter,SKU-1009,Peyaj 1kg,Vegetable,3,73.25,219.75,bkash,delivered
+ORD30144,05-Nov-2026,Mirpur,Sumaiya Khan,SKU-1006,Alu 2kg,Vegetable,3,69.25,207.75,nagad,delivered
+ORD30130,2026-11-19,Chattogram,Arif Chowdhury,SKU-1004,Ilish 1kg,Fish,2,1520.00,3040.00,rocket,delivered
+ORD30105,2026-12-22,Gulshan,Kamal Uddin,SKU-1007,Chaa Pata 400g,Grocery,1,232.25,232.25,nagad,delivered
+ORD30051,2026-12-24,Uttara,Sumaiya Khan,SKU-1012,Rui Mach 1kg,Fish,3,480.00,1440.00,nagad,delivered
+ORD30136,2026-11-25,Chattogram,Jannat Islam,SKU-1010,Apel 1kg,Fruit,4,552.50,2210.00,cash on delivery,returned
+ORD30075,2026-12-20,Sylhet,Masud Rana,SKU-1003,Dim 12pc,GROCERY,1,147.25,147.25,Cash on delivery,delivered
+ORD30002,2026-11-03,Chattogram,Jannat Islam,SKU-1001,Miniket Chal 5kg,Grocery,5,620.25,3101.25,cash on delivery,delivered
+ORD30124,2026-11-13,Sylhet,Mim Begum,SKU-1001,Miniket Chal 5kg,GROCERY,2,620.25,1240.50,ROCKET,delivered
+ORD30085,2026-12-02,Mirpur,Nasrin Sultana,SKU-1002,Soybean Oil 2L,Grocery,3,350.00,1050.00,cash on delivery,delivered
+ORD30035,2026-12-08,Chattogram,Afsana Chowdhury,SKU-1005,Broiler Murgi 1kg,Meat,1,203.00,203.00,nagad,delivered
+ORD30184,2026-11-17,Sylhet,Rahim Uddin,SKU-1012,Rui Mach 1kg,Fish,1,480.00,BDT 480.00,card,delivered
+ORD30171,2026-12-04,Mirpur,Tanvir Hossain,,Dahi 500g,Dairy,3,125.00,375.00,bkash,returned
+ORD30009,2026-12-10,Sylhet,Sumaiya Khan,SKU-1008,Doodh 1L,Dairy,3,93.00,279.00,rocket,delivered
+ORD30086,2026-11-03,Chattogram,Imran Hossain,SKU-1002,Soybean Oil 2L,Grocery,1,350.00,350.00,card,delivered
+ORD30216,2026-11-21,Uttara,Taslima Khatun,SKU-1003,Dim 12pc,Grocery,2,147.25,294.50,nagad,delivered
+ORD30296,2026-11-17,Gulshan,  Jahid Hasan ,SKU-1001, Miniket Chal 5kg,Grocery,3,620.25,1860.75,cash on delivery,delivered
+ORD30096,2026-11-13,Sylhet,  Nasrin Sultana ,SKU-1003, Dim 12pc,Grocery,1,147.25,147.25,bkash,delivered
+ORD30200,2026-11-05,Sylhet,Arif Chowdhury,SKU-1004,Ilish 1kg,Fish,1,1520.00,1520.00,cash on delivery,cancelled
+ORD30133,2026-12-22,Sylhet,Taslima Khatun,SKU-1012,Rui Mach 1kg,Fish,5,480.00,2400.00,cash on delivery,delivered
+ORD30271,2026-12-20,Chattogram,Rehana Begum,SKU-1006,Alu 2kg,Vegetable,3,69.25,207.75,bkash,cancelled
+ORD30038,2026-11-11,Dhanmondi,Arif Chowdhury,SKU-1001,Miniket Chal 5kg,Grocery,1,620.25,620.25,rocket,cancelled
+ORD30036,2026-11-09,Chattogram,Jahid Hasan,SKU-1005,Broiler Murgi 1kg,Meat,2,203.00,BDT 406.00,cash on delivery,delivered
+ORD30127,2026-12-16,Sylhet,Mim Begum,SKU-1005,Broiler Murgi 1kg,Meat,5,203.00,1015.00,cash on delivery,delivered
+ORD30221,2026-12-26,Gulshan,Nusrat Akter,SKU-1011,Dahi 500g,Dairy,1,125.00,BDT 125.00,card,delivered
+ORD30128,2026-11-17,Dhanmondi,Sabbir Rahman,SKU-1009,Peyaj 1kg,Vegetable,2,73.25,146.50,card,delivered
+ORD30242,2026-11-19,Uttara,Tanvir Hossain,SKU-1012,Rui Mach 1kg,fish,4,480.00,1920.00,Bkash,delivered
+ORD30095,2026-12-12,Gulshan,Jahid Hasan,SKU-1006,Alu 2kg,Vegetable,0,69.25,69.25,bkash,delivered
+ORD30155,2026-12-16,Chattogram,Nasrin Sultana,SKU-1006,Alu 2kg,Vegetable,5,69.25,346.25,card,delivered
+ORD30043,2026-12-16,Chattogram,Nasrin Sultana,SKU-1003,Dim 12pc,Grocery,2,147.25,294.50,bkash,delivered
+ORD30056,2026-11-01,Dhanmondi,Tanvir Hossain,SKU-1010,Apel 1kg,Fruit,3,552.50,1657.50,nagad,delivered
+ORD30178,2026-11-11,Uttara,Masud Rana,SKU-1009,Peyaj 1kg,Vegetable,4,73.25,146.50,bkash,delivered
+ORD30252,2026-11-01,Mirpur,Jahid Hasan,SKU-1012,Rui Mach 1kg,Fish,2,480.00,960.00,card,delivered
+ORD30236,2026-11-13,Uttara,Kamal Uddin,SKU-1002,Soybean Oil 2L,Grocery,2,350.00,700.00,card,returned
+ORD30167,2026-12-28,Gulshan,Sabbir Rahman,SKU-1012,Rui Mach 1kg,Fish,5,480.00,2400.00,card,delivered
+ORD30193,2026-12-26,Uttara,Mim Begum,SKU-1004,Ilish 1kg,Fish,1,1520.00,1520.00,bkash,delivered
+,2026-12-26,Uttara,Rahim Uddin,SKU-1002,Soybean Oil 2L,Grocery,1,350.00,350.00,rocket,delivered
+ORD30246,2026-11-23,Mirpur,Fahim Ahmed,SKU-1006,Alu 2kg,Vegetable,2,69.25,138.50,card,delivered
+ORD30309,2026-12-02,Sylhet,Taslima Khatun,SKU-1002,Soybean Oil 2L,Grocery,1,350.00,350.00,nagad,delivered
+ORD30110,2026-11-27,Uttara,  Masud Rana ,SKU-1005, Broiler Murgi 1kg,Meat,1,203.00,203.00,cash on delivery,returned
+ORD30222,2026-11-27,Mirpur,Kamal Uddin,SKU-1012,Rui Mach 1kg,Fish,1,480.00,480.00,bkash,cancelled
+ORD30044,2026-11-17,Uttara,Nusrat Akter,SKU-1009,Peyaj 1kg,Vegetable,2,73.25,146.50,nagad,returned
+ORD30151,2026-12-12,Mirpur,Imran Hossain,SKU-1006,Alu 2kg,Vegetable,4,null,277.00,nagad,delivered
+ORD30253,2026-12-02,Sylhet,Rahim Uddin,SKU-1001,Miniket Chal 5kg,Grocery,2,620.25,1240.50,card,delivered
+ORD30220,2026-11-25,Mirpur,Sumaiya Khan,SKU-1002,Soybean Oil 2L,Grocery,1,350.00,350.00,bkash,delivered
+ORD30003,2026-12-04,Dhanmondi,Arif Chowdhury,SKU-1006,Alu 2kg,Vegetable,1,69.25,69.25,card,delivered
+ORD30163,2026-12-24,Dhanmondi,Sharmin Akter,SKU-1008,Doodh 1L,Dairy,1,93.00,93.00,nagad,delivered
+ORD30034,07-Nov-2026,Chattogram,Arif Chowdhury,SKU-1004,Ilish 1kg,Fish,3,1520.00,4560.00,rocket,delivered
+ORD30165,2026-12-26,Uttara,Imran Hossain,SKU-1010,Apel 1kg,FRUIT,2,552.50,1105.00,Card,cancelled
+ORD30280,2026-11-01,Mirpur,Shahin Alam,SKU-1002,Soybean Oil 2L,Grocery,1,350.00,350.00,cash on delivery,delivered
+ORD30164,2026-11-25,Sylhet,Afsana Chowdhury,SKU-1008,Doodh 1L,Dairy,4,93.00,372.00,rocket,cancelled
+ORD30061,2026-12-06,Dhanmondi,  Nusrat Akter ,SKU-1001, Miniket Chal 5kg,Grocery,5,620.25,3101.25,cash on delivery,delivered
+ORD30245,2026-12-22,Mirpur,Sharmin Akter,SKU-1005,Broiler Murgi 1kg,Meat,2,203.00,406.00,bkash,cancelled
+ORD30017,2026-12-18,Gulshan,Kamal Uddin,SKU-1004,Ilish 1kg,Fish,3,1520.00,4560.00,bkash,delivered
+ORD30192,2026-11-25,Mirpur,Nusrat Akter,SKU-1012,Rui Mach 1kg,Fish,2,480.00,960.00,bkash,delivered
+ORD30048,2026-11-21,Uttara,Rehana Begum,SKU-1006,Alu 2kg,Vegetable,1,69.25,Tk 69.25,cash on delivery,cancelled
+ORD30148,2026-11-09,Sylhet,Jannat Islam,SKU-1001,Miniket Chal 5kg,Grocery,4,620.25,2481.00,rocket,delivered
+ORD30069,2026-12-14,Mirpur,Nusrat Akter,SKU-1009,Peyaj 1kg,Vegetable,1,73.25,73.25,card,cancelled
+ORD30293,2026-12-14,Chattogram,Arif Chowdhury,SKU-1004,Ilish 1kg,Fish,3,1520.00,4560.00,cash on delivery,delivered
+ORD30134,2026-11-23,Sylhet,Jannat Islam,SKU-1004,Ilish 1kg,Fish,4,1520.00,6080.00,card,delivered
+ORD30112,2026-11-01,Chattogram,Afsana Chowdhury,SKU-1010,Apel 1kg,Fruit,1,552.50,552.50,card,delivered
+ORD30209,2026-12-14,Uttara,Rehana Begum,SKU-1007,Chaa Pata 400g,Grocery,1,232.25,232.25,nagad,delivered
+ORD30071,2026-12-16,Gulshan,Imran Hossain,SKU-1011,Dahi 500g,Dairy,2,125.00,250.00,bkash,delivered
+ORD30065,2026-12-10,Uttara,Shahin Alam,SKU-1006,Alu 2kg,Vegetable,1,69.25,69.25,cash on delivery,delivered
+ORD30114,2026-11-03,Sylhet,Taslima Khatun,SKU-1007,Chaa Pata 400g,Grocery,1,232.25,232.25,rocket,cancelled
+ORD30150,2026-11-11,Uttara,Imran Hossain,SKU-1002,Soybean Oil 2L,Grocery,0,350.00,700.00,cash on delivery,delivered
+ORD30278,2026-11-27,Gulshan,Tanvir Hossain,SKU-1004,Ilish 1kg,Fish,2,1520.00,3040.00,nagad,delivered
+ORD30138,2026-11-27,Chattogram,Rahim Uddin,SKU-1001,Miniket Chal 5kg,Grocery,2,free,1240.50,rocket,delivered
+ORD30005,2026-12-06,Gulshan,Sumaiya Khan,SKU-1002,Soybean Oil 2L,Grocery,1,350.00,350.00,nagad,cancelled
+ORD30049,2026-12-22,Uttara,Shahin Alam,SKU-1004,Ilish 1kg,Fish,1,1520.00,1520.00,nagad,returned
+ORD30201,2026-12-06,Gulshan,  Sharmin Akter ,SKU-1002, Soybean Oil 2L,Grocery,2,350.00,700.00,cash on delivery,delivered
+ORD30115,2026-12-04,Sylhet,Arif Chowdhury,SKU-1011,Dahi 500g,Dairy,2,125.00,250.00
+ORD30302,2026-11-23,Uttara,Fahim Ahmed,SKU-1005,Broiler Murgi 1kg,Meat,1,203.00,Tk 203.00,rocket,delivered
+ORD30007,2026-12-08,Gulshan,Arif Chowdhury,SKU-1001,Miniket Chal 5kg,Grocery,4,620.25,2481.00,card,returned
+ORD30006,2026-11-07,Chattogram,Sabbir Rahman,SKU-1006,Alu 2kg,Vegetable,1,69.25,69.25,cash on delivery,cancelled
+ORD30082,2026-11-27,Chattogram,Jahid Hasan,SKU-1003,Dim 12pc,Grocery,1,147.25,147.25,bkash,delivered
+ORD30279,2026-12-28,Uttara,Mim Begum,SKU-1004,Ilish 1kg,Fish,1,1520.00,"1,520.00",nagad,delivered
+ORD30212,2026-11-17,Sylhet,Sharmin Akter,SKU-1010,Apel 1kg,Fruit,4,552.50,2210.00
+ORD30218,2026-11-23,Uttara,Masud Rana,SKU-1012,Rui Mach 1kg,Fish,1,480.00,480.00,bkash,returned
+ORD30174,2026-11-07,Mirpur,Jannat Islam,SKU-1009,Peyaj 1kg,Vegetable,3,73.25,219.75,cash on delivery,delivered
+ORD30016,2026-11-17,Mirpur,Afsana Chowdhury,SKU-1002,Soybean Oil 2L,Grocery,3,350.00,1050.00,cash on delivery,returned
+ORD30267,2026-12-16,Mirpur,Nusrat Akter,SKU-1012,Rui Mach 1kg,Fish,4,480.00,1920.00,bkash,delivered
+ORD30063,2026-12-08,Uttara,Nasrin Sultana,SKU-1010,Apel 1kg,Fruit,2,552.50,1105.00,nagad,delivered
+ORD30029,2026-12-02,Gulshan,Rahim Uddin,SKU-1012,Rui Mach 1kg,Fish,3,480.00,1440.00,rocket,delivered
+ORD30013,2026-12-14,Mirpur,Ruma Akter,SKU-1012,Rui Mach 1kg,Fish,2,480.00,960.00,cash on delivery,returned
+ORD30073,2026-12-18,Uttara,  Sumaiya Khan ,SKU-1008, Doodh 1L,Dairy,2,93.00,186.00,cash on delivery,delivered
+ORD30098,2026-11-15,Chattogram,Nadia Haque,,Dim 12pc,Grocery,2,147.25,294.50,nagad,delivered
+ORD30169,2026-12-02,Sylhet,Ruma Akter,SKU-1006,Alu 2kg,Vegetable,1,69.25,69.25,bkash,delivered
+ORD30111,2026-12-28,Uttara,Jannat Islam,SKU-1001,Miniket Chal 5kg,Grocery,5,620.25,3101.25,card,returned
+ORD30304,2026-11-25,Uttara,Fahim Ahmed,SKU-1002,Soybean Oil 2L,Grocery,2,350.00,700.00,rocket,delivered
+ORD30274,2026-11-23,Mirpur,Taslima Khatun,SKU-1012,Rui Mach 1kg,Fish,1,480.00,480.00,nagad,delivered
+ORD30026,2026-11-27,Gulshan,Kamal Uddin,SKU-1002,Soybean Oil 2L,Grocery,3,350.00,1050.00,card,delivered
+ORD30024,2026-11-25,Gulshan,Afsana Chowdhury,SKU-1004,Ilish 1kg,fish,3,1520.00,4560.00,Bkash,delivered
+ORD30068,13-Nov-2026,Chattogram,Fahim Ahmed,SKU-1012,Rui Mach 1kg,Fish,2,480.00,960.00,rocket,delivered
+ORD30205,2026-12-10,Dhanmondi,Afsana Chowdhury,SKU-1012,Rui Mach 1kg,Fish,3,480.00,1440.00,cash on delivery,delivered
+ORD30143,04-Dec-2026,Gulshan,Nusrat Akter,SKU-1012,Rui Mach 1kg,Fish,1,480.00,480.00,nagad,delivered
+ORD30158,2026-11-19,Dhanmondi,Rehana Begum,SKU-1001,Miniket Chal 5kg,Grocery,2,620.25,1240.50,cash on delivery,delivered
+ORD30139,2026-12-28,Mirpur,Afsana Chowdhury,SKU-1010,Apel 1kg,Fruit,1,552.50,552.50,card,delivered
+ORD30289,2026-12-10,Uttara,Rakib Mia,SKU-1004,Ilish 1kg,Fish,1,1520.00,1520.00,nagad,delivered
+ORD30234,2026-11-11,Dhanmondi,Afsana Chowdhury,SKU-1006,Alu 2kg,Vegetable,3,69.25,207.75,card,delivered
+ORD30227,2026-12-04,Sylhet,Fahim Ahmed,SKU-1007,Chaa Pata 400g,Grocery,3,?,696.75,bkash,delivered
+ORD30248,2026-11-25,Gulshan,Sumaiya Khan,SKU-1006,Alu 2kg,Vegetable,2,69.25,138.50,card,delivered
+ORD30179,2026-12-12,Chattogram,Rahim Uddin,SKU-1005,Broiler Murgi 1kg,Meat,2,203.00,406.00,card,returned
+ORD30079,24/12/2026,Sylhet,Jahid Hasan,SKU-1012,Rui Mach 1kg,Fish,3,480.00,1440.00,nagad,delivered
+ORD30080,2026-11-25,Gulshan,Kamal Uddin,SKU-1008,Doodh 1L,Dairy,5,93.00,465.00,rocket,delivered
+ORD30145,2026-12-06,Dhanmondi,Sabbir Rahman,SKU-1004,Ilish 1kg,Fish,2,1520.00,3040.00,cash on delivery,delivered
+ORD30084,2026-11-01,Dhanmondi,Masud Rana,SKU-1010,Apel 1kg,fruit,2,552.50,1105.00,Bkash,returned
+ORD30149,2026-12-10,Gulshan,Nasrin Sultana,SKU-1011,Dahi 500g,Dairy,1,125.00,125.00,bkash,delivered
+ORD30109,2026-12-26,Gulshan,  Rehana Begum ,SKU-1012, Rui Mach 1kg,Fish,2,480.00,960.00,cash on delivery,delivered
+ORD30129,2026-12-18,Gulshan,Rehana Begum,SKU-1002,Soybean Oil 2L,Grocery,two,350.00,700.00,bkash,returned
+ORD30153,2026-12-14,Sylhet,Tanvir Hossain,SKU-1011,Dahi 500g,Dairy,2,125.00,250.00,cash on delivery,delivered
+ORD30012,2026-11-13,Gulshan,Sumaiya Khan,,Broiler Murgi 1kg,Meat,2,203.00,406.00,card,delivered
+ORD30281,2026-12-02,Gulshan,Jannat Islam,SKU-1008,Doodh 1L,Dairy,1,93.00,93.00,card,delivered
+ORD30119,2026-12-08,Gulshan,Nasrin Sultana,SKU-1010,Apel 1kg,Fruit,tin,552.50,2762.50,nagad,delivered
+ORD30177,2026-12-10,Gulshan,Sumaiya Khan,SKU-1007,Chaa Pata 400g,Grocery,1,232.25,232.25,card,delivered
+ORD30166,2026-11-27,Dhanmondi,  Imran Hossain ,SKU-1005, Broiler Murgi 1kg,Meat,4,203.00,812.00,card,delivered
+ORD30305,2026-12-26,Gulshan,Afsana Chowdhury,SKU-1009,Peyaj 1kg,Vegetable,1,73.25,73.25,nagad,returned
+ORD30004,2026-11-05,Chattogram,Shahin Alam,SKU-1009,Peyaj 1kg,Vegetable,3,73.25,109.88,rocket,delivered
+ORD30104,2026-11-21,Uttara,Nadia Haque,SKU-1012,Rui Mach 1kg,Fish,1,480.00,480.00,rocket,delivered
+ORD30206,2026-11-11,Uttara,Sabbir Rahman,SKU-1007,Chaa Pata 400g,Grocery,2,232.25,BDT 464.50,rocket,delivered
+ORD30287,2026-12-08,Mirpur,Arif Chowdhury,SKU-1004,Ilish 1kg,Fish,5,1520.00,7600.00,cash on delivery,delivered
+ORD30101,2026-12-18,Mirpur,Sharmin Akter,SKU-1003,Dim 12pc,Grocery,2,147.25,294.50,card,delivered
+ORD30092,2026-11-09,Sylhet,Sharmin Akter,SKU-1003,Dim 12pc,Grocery,3,147.25,441.75,card,delivered
+ORD30301,2026-12-22,Dhanmondi,Sharmin Akter,SKU-1012,Rui Mach 1kg,Fish,5,480.00,2400.00,cash on delivery,delivered
+ORD30116,2026-11-05,Dhanmondi,Rakib Mia,SKU-1004,Ilish 1kg,Fish,3,1520.00,4560.00,card,returned
+ORD30137,2026-12-26,Chattogram,Shahin Alam,SKU-1007,Chaa Pata 400g,Grocery,two,232.25,929.00,cash on delivery,cancelled
+ORD30276,2026-11-25,Uttara,Ruma Akter,SKU-1010,Apel 1kg,Fruit,1,552.50,552.50,bkash,delivered
+ORD30076,2026-11-21,Mirpur,Masud Rana,SKU-1010,Apel 1kg,Fruit,1,552.50,552.50,cash on delivery,delivered
+ORD30058,2026-11-03,Uttara,Masud Rana,SKU-1001,Miniket Chal 5kg,Grocery,3,620.25,1860.75,nagad,delivered
+ORD30089,2026-12-06,Chattogram,Fahim Ahmed,SKU-1011,Dahi 500g,Dairy,2,125.00,250.00,bkash,delivered
+ORD30219,2026-12-24,Mirpur,  Kamal Uddin ,SKU-1011, Dahi 500g,Dairy,3,125.00,375.00,cash on delivery,delivered
+ORD30090,2026-11-07,Chattogram,Masud Rana,SKU-1012,Rui Mach 1kg,Fish,2,480.00,960.00,card,delivered
+ORD30247,2026-12-24,Mirpur,Sumaiya Khan,SKU-1009,Peyaj 1kg,Vegetable,4,73.25,293.00,card,delivered
+ORD30223,2026-12-28,Chattogram,Tanvir Hossain,SKU-1010,Apel 1kg,fruit,4,552.50,2210.00,Bkash,returned
+ORD30052,2026-11-25,Dhanmondi,Afsana Chowdhury,SKU-1009,Peyaj 1kg,Vegetable,4,73.25,293.00,bkash,delivered
+ORD30303,2026-12-24,Gulshan,Taslima Khatun,SKU-1006,Alu 2kg,Vegetable,-1,69.25,207.75,bkash,delivered
+ORD30255,2026-12-04,Uttara,Jannat Islam,SKU-1005,Broiler Murgi 1kg,Meat,2,203.00,406.00,nagad,delivered
+ORD30315,2026-12-08,Mirpur,Rakib Mia,SKU-1010,Apel 1kg,Fruit,1,552.50,552.50,bkash,returned
+ORD30000,2026-11-01,Gulshan,Imran Hossain,SKU-1011,Dahi 500g,Dairy,3,125.00,375.00,bkash,cancelled
+ORD30198,2026-11-03,Sylhet,Jahid Hasan,SKU-1009,Peyaj 1kg,Vegetable,1,73.25,73.25,bkash,returned
+ORD30033,2026-12-06,Sylhet,Sabbir Rahman,SKU-1009,Peyaj 1kg,Vegetable,3,73.25,219.75,cash on delivery,delivered
+ORD30010,2026-11-11,Sylhet,Jahid Hasan,SKU-1005,Broiler Murgi 1kg,Meat,2,203.00,406.00,cash on delivery,delivered
+ORD30066,2026-11-11,Mirpur,Kamal Uddin,SKU-1010,Apel 1kg,Fruit,1,552.50,552.50,bkash,delivered
+ORD30156,2026-11-17,Dhanmondi,Nasrin Sultana,SKU-1009,Peyaj 1kg,Vegetable,3,73.25,219.75,card,cancelled
+ORD30106,2026-11-23,Chattogram,Tanvir Hossain,SKU-1003,Dim 12pc,Grocery,2,147.25,Tk 294.50,card,delivered
+ORD30172,2026-11-05,Mirpur,Jahid Hasan,SKU-1004,Ilish 1kg,Fish,5,1520.00,7600.00,bkash,delivered
+ORD30203,2026-12-08,Dhanmondi,Arif Chowdhury,SKU-1006,Alu 2kg,Vegetable,3,69.25,207.75,card,delivered
+ORD30176,2026-11-09,Chattogram,Sharmin Akter,SKU-1003,Dim 12pc,Grocery,2,147.25,294.50,nagad,delivered
+ORD30027,28-Dec-2026,Uttara,Tanvir Hossain,SKU-1010,Apel 1kg,Fruit,3,552.50,1657.50,rocket,delivered
+ORD30019,2026-12-20,Sylhet,Mim Begum,SKU-1007,Chaa Pata 400g,Grocery,1,232.25,325.15,cash on delivery,delivered
+ORD30154,2026-11-15,Chattogram,Kamal Uddin,SKU-1010,Apel 1kg,Fruit,5,552.50,"2,762.50",card,delivered
+ORD30224,2026-11-01,Gulshan,Rakib Mia,SKU-1001,Miniket Chal 5kg,Grocery,1,620.25,620.25,card,delivered
+ORD30099,2026-12-16,Uttara,Sabbir Rahman,SKU-1011,Dahi 500g,DAIRY,1,125.00,125.00,CARD,delivered
+ORD30118,2026-11-07,Sylhet,Tanvir Hossain,SKU-1009,Peyaj 1kg,Vegetable,5,73.25,366.25,rocket,cancelled
+ORD30014,2026-11-15,Sylhet,Sharmin Akter,SKU-1009,Peyaj 1kg,Vegetable,4,73.25,293.00,card,delivered
+ORD30159,2026-12-20,Gulshan,Jannat Islam,SKU-1007,Chaa Pata 400g,Grocery,3,232.25,696.75,nagad,delivered
+ORD30217,2026-12-22,Dhanmondi,Masud Rana,SKU-1009,Peyaj 1kg,VEGETABLE,3,73.25,219.75,Card,delivered
+ORD30199,2026-12-04,Sylhet,Fahim Ahmed,SKU-1002,Soybean Oil 2L,Grocery,2,350.00,700.00,bkash,delivered
+ORD30126,2026-11-15,Gulshan,Nusrat Akter,SKU-1002,Soybean Oil 2L,Grocery,1,350.00,350.00,cash on delivery,delivered
+ORD30298,2026-11-19,Gulshan,Arif Chowdhury,SKU-1007,Chaa Pata 400g,Grocery,2,232.25,464.50,cash on delivery,returned
+ORD30213,2026-12-18,Chattogram,Rahim Uddin,SKU-1009,Peyaj 1kg,Vegetable,4,73.25,293.00,cash on delivery,cancelled
+ORD30037,2026-12-10,Sylhet,Tanvir Hossain,SKU-1012,Rui Mach 1kg,Fish,2,480.00,960.00,bkash,delivered
+ORD30107,2026-12-24,Gulshan,Sumaiya Khan,SKU-1012,Rui Mach 1kg,Fish,2,480.00,960.00,card,returned
+ORD30093,2026-12-10,Uttara,Rakib Mia,SKU-1009,Peyaj 1kg,Vegetable,2,73.25,146.50,nagad,returned
+ORD30057,2026-12-02,Gulshan,Rakib Mia,SKU-1002,Soybean Oil 2L,Grocery,1,350.00,350.00,rocket,delivered
+ORD30232,2026-11-09,Mirpur,Fahim Ahmed,SKU-1004,Ilish 1kg,Fish,0,1520.00,7600.00,bkash,delivered
+ORD30310,2026-11-03,Mirpur,Kamal Uddin,SKU-1002,Soybean Oil 2L,GROCERY,2,350.00,700.00,Card,returned
+ORD30286,2026-11-07,Sylhet,Sharmin Akter,SKU-1012,Rui Mach 1kg,fish,3,480.00,1440.00,Nagad,delivered
+ORD30109,2026-12-26,Gulshan,  Rehana Begum ,SKU-1012, Rui Mach 1kg,Fish,2,480.00,960.00,cash on delivery,delivered
+ORD30120,2026-11-09,Sylhet,Rahim Uddin,SKU-1001,Miniket Chal 5kg,grocery,1,620.25,620.25,NAGAD,delivered
+ORD30239,16-Dec-2026,Sylhet,Jahid Hasan,SKU-1007,Chaa Pata 400g,Grocery,1,232.25,232.25,bkash,delivered
+ORD30123,2026-12-12,Uttara,Sumaiya Khan,,Apel 1kg,Fruit,2,552.50,1105.00,bkash,returned
+ORD30008,2026-11-09,Dhanmondi,Masud Rana,SKU-1001,Miniket Chal 5kg,Grocery,4,620.25,2481.00,bkash,delivered
+ORD30306,2026-11-27,Dhanmondi,Fahim Ahmed,SKU-1005,Broiler Murgi 1kg,Meat,1,203.00,203.00,cash on delivery,delivered
+ORD30231,2026-12-08,Uttara,  Jannat Islam ,SKU-1010, Apel 1kg,Fruit,4,552.50,2210.00,nagad,delivered
+ORD30059,2026-12-04,Sylhet,Kamal Uddin,SKU-1006,Alu 2kg,Vegetable,5,69.25,346.25
+ORD30260,2026-11-09,Dhanmondi,Tanvir Hossain,SKU-1001,Miniket Chal 5kg,Grocery,1,620.25,620.25,rocket,delivered
+ORD30244,2026-11-21,Gulshan,Sharmin Akter,SKU-1001,Miniket Chal 5kg,Grocery,1,620.25,620.25,bkash,delivered
+ORD30122,2026-11-11,Gulshan,Rakib Mia,SKU-1010,Apel 1kg,Fruit,2,552.50,1105.00,card,delivered
+ORD30197,2026-12-02,Dhanmondi,Rakib Mia,SKU-1007,Chaa Pata 400g,Grocery,1,232.25,232.25,cash on delivery,delivered
+ORD30266,2026-11-15,Dhanmondi,Taslima Khatun,SKU-1007,Chaa Pata 400g,Grocery,1,232.25,232.25,cash on delivery,delivered
+ORD30074,2026-11-19,Chattogram,Taslima Khatun,SKU-1001,Miniket Chal 5kg,Grocery,1,620.25,620.25,nagad,delivered
+ORD30237,14/12/2026,Gulshan,Fahim Ahmed,SKU-1002,Soybean Oil 2L,Grocery,4,350.00,1400.00,rocket,delivered
+ORD30272,2026-11-21,Chattogram,Nusrat Akter,SKU-1008,Doodh 1L,Dairy,2,93.00,186.00,nagad,delivered
+ORD30208,2026-11-13,Gulshan,Jahid Hasan,SKU-1003,Dim 12pc,Grocery,2,147.25,294.50,bkash,delivered
+ORD30060,2026-11-05,Uttara,Ruma Akter,SKU-1006,Alu 2kg,Vegetable,4,69.25,277.00,nagad,delivered
+,2026-11-07,Dhanmondi,Nusrat Akter,SKU-1012,Rui Mach 1kg,Fish,4,480.00,1920.00,cash on delivery,delivered
+ORD30283,2026-12-04,Uttara,Rehana Begum,SKU-1009,Peyaj 1kg,Vegetable,2,73.25,146.50,card,delivered
+ORD30240,2026-11-17,Mirpur,Shahin Alam,SKU-1010,Apel 1kg,Fruit,3,552.50,1657.50,card,delivered
+ORD30025,2026-12-26,Uttara,Fahim Ahmed,SKU-1009,Peyaj 1kg,Vegetable,2,73.25,146.50,bkash,cancelled
+ORD30053,2026-12-26,Chattogram,Nadia Haque,SKU-1001,Miniket Chal 5kg,Grocery,1,620.25,620.25
+ORD30265,2026-12-14,Uttara,Arif Chowdhury,SKU-1003,Dim 12pc,Grocery,3,147.25,441.75,nagad,delivered
+ORD30162,2026-11-23,Mirpur,Mim Begum,SKU-1003,Dim 12pc,Grocery,2,147.25,294.50,nagad,cancelled
+ORD30316,2026-11-09,Dhanmondi,Shahin Alam,SKU-1003,Dim 12pc,Grocery,3,147.25,441.75,rocket,cancelled
+ORD30062,2026-11-07,Mirpur,Nadia Haque,SKU-1001,Miniket Chal 5kg,Grocery,2,620.25,"1,240.50",cash on delivery,delivered
+ORD30203,2026-12-08,Dhanmondi,Arif Chowdhury,SKU-1006,Alu 2kg,Vegetable,3,69.25,207.75,card,delivered
+ORD30215,2026-12-20,Sylhet,Ruma Akter,SKU-1011,Dahi 500g,Dairy,0,125.00,250.00,nagad,delivered
+ORD30077,2026-12-22,Uttara,Jahid Hasan,SKU-1010,Apel 1kg,Fruit,3,552.50,"1,657.50",bkash,delivered
+ORD30284,2026-11-05,Uttara,Nusrat Akter,SKU-1005,Broiler Murgi 1kg,Meat,4,203.00,812.00,cash on delivery,delivered
+ORD30113,2026-12-02,Sylhet,Nadia Haque,SKU-1004,Ilish 1kg,Fish,2,1520.00,3040.00,bkash,delivered
+ORD30264,2026-11-13,Mirpur,Taslima Khatun,SKU-1011,Dahi 500g,Dairy,4,125.00,500.00,bkash,cancelled
+ORD30117,2026-12-06,Gulshan,Kamal Uddin,SKU-1002,Soybean Oil 2L,Grocery,2,350.00,700.00,bkash,delivered

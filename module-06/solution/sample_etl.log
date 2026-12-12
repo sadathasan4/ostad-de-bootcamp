@@ -1,0 +1,36 @@
+2026-12-07 16:16:46  INFO      ThelaGari ETL 1.0.0 starting
+2026-12-07 16:16:46  DEBUG     .env: python-dotenv
+2026-12-07 16:16:46  DEBUG     API key: sk-demo...3f9a
+2026-12-07 16:16:46  DEBUG     --- settings, and where each one came from ---
+2026-12-07 16:16:46  DEBUG         dest         module-06/output/clean.csv          <- config.yaml
+2026-12-07 16:16:46  DEBUG         log_file     module-06/output/etl.log            <- config.yaml
+2026-12-07 16:16:46  DEBUG         log_level    DEBUG                               <- command line
+2026-12-07 16:16:46  DEBUG         min_amount   0.0                                 <- config.yaml
+2026-12-07 16:16:46  DEBUG         retries      4                                   <- config.yaml
+2026-12-07 16:16:46  DEBUG         source       module-06/data/sales_dirty.csv      <- config.yaml
+2026-12-07 16:16:46  WARNING   attempt 1 failed (could not reach the source) — retrying in 0.2s
+2026-12-07 16:16:47  WARNING   attempt 2 failed (could not reach the source) — retrying in 0.4s
+2026-12-07 16:16:47  INFO      read 20 rows (excluding the header)
+2026-12-07 16:16:47  DEBUG     header: order_id, order_date, customer_name, item_name, quantity, amount, payment, status
+2026-12-07 16:16:47  DEBUG     line 2 ok
+2026-12-07 16:16:47  DEBUG     line 3 ok
+2026-12-07 16:16:47  DEBUG     line 4 ok
+2026-12-07 16:16:47  ERROR     line 5 dropped — BadValueError: quantity is not a number: 'তিন'
+2026-12-07 16:16:47  DEBUG     line 6 ok
+2026-12-07 16:16:47  DEBUG     line 7 ok
+2026-12-07 16:16:47  ERROR     line 8 dropped — MissingFieldError: order_id is empty
+2026-12-07 16:16:47  DEBUG     line 9 ok
+2026-12-07 16:16:47  ERROR     line 10 dropped — MissingFieldError: expected 8 fields, got 7
+2026-12-07 16:16:47  DEBUG     line 11 ok
+2026-12-07 16:16:47  DEBUG     line 12 ok
+2026-12-07 16:16:47  ERROR     line 13 dropped — BadValueError: quantity is zero or negative: -2
+2026-12-07 16:16:47  DEBUG     line 14 ok
+2026-12-07 16:16:47  ERROR     line 15 dropped — BadValueError: bad date: '08/11/2026'
+2026-12-07 16:16:47  DEBUG     line 16 ok
+2026-12-07 16:16:47  ERROR     line 17 dropped — BadValueError: amount is not a number: 'N/A'
+2026-12-07 16:16:47  DEBUG     line 18 ok
+2026-12-07 16:16:47  DEBUG     line 19 ok
+2026-12-07 16:16:47  DEBUG     line 20 ok
+2026-12-07 16:16:47  DEBUG     line 21 ok
+2026-12-07 16:16:47  INFO      wrote 14 rows to module-06/output/clean.csv
+2026-12-07 16:16:47  INFO      done — kept 14, dropped 6, skipped 0, total 9592.00

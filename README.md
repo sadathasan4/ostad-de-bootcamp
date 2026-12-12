@@ -75,14 +75,23 @@ module-04/          সপ্তাহ ৪ — dictionary, CSV আর JSON
   solution/         ক্লাসের পরে মেলানোর জন্য
   assignments/      মডিউলের শেষের কাজ
 
-module-05/          Week 5 — broken data, exceptions, logging, retries, OOP pipelines
-  data/             dirty CSVs (class + assignment)
-  starter/          files you fill in
-  solution/         solutions, expected output, sample log
-  assignments/      the module assignment
+module-05/          সপ্তাহ ৫ — ভাঙা data: exception, logging, retry
+  data/             নোংরা CSV — ২০ সারি, ৬টা ভাঙা
+  starter/          যে ফাইলগুলো আপনি পূরণ করবেন
+  solution/         সমাধান আর নমুনা log
 
-> From Module 5 on, all course material is in English.
+module-06/          সপ্তাহ ৬ — venv, pip, .env, config, argparse
+  RUN_SHEET.md      ক্লাসে চালানোর কমান্ডগুলো
+  requirements.txt  pinned dependency
+  config.yaml       default setting
+  .env.example      কোন কোন secret লাগে (value কখনো না)
+  starter/          যে ফাইলগুলো আপনি পূরণ করবেন
+  solution/         সমাধান
+  assignments/      মডিউলের শেষের কাজ
 ```
+
+> মডিউল ৬ থেকে লিখিত ফাইলগুলো ইংরেজিতে — আপনারাই চেয়েছিলেন। ক্লাস আগের
+> মতোই বাংলায়।
 
 ---
 

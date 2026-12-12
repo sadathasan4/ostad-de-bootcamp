@@ -1,0 +1,12 @@
+# Module 6 — pinned dependencies
+#
+# Pinned with == , not >= , on purpose. A pin means everyone in this
+# batch runs the exact same code. Without it, you install one version
+# today and a classmate installs a different one next week, and the
+# same script behaves differently on the two machines.
+#
+# Install:   pip install -r module-06/requirements.txt
+# Check:     pip list
+
+python-dotenv==1.0.1
+PyYAML==6.0.2
