@@ -1,0 +1,6 @@
+# Reference answer for Level 2b. Students write their own version
+# of this in week-06/config.yaml.
+source: module-06/data/sales_week3.csv
+top: 5
+by: revenue
+group: item

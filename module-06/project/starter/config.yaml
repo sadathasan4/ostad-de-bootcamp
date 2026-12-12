@@ -1,0 +1,10 @@
+# clean_retail — default settings.
+# Committed to git. Defaults only, never a password or key.
+
+source: ../data/retail_messy.csv
+outdir: out
+log_level: INFO
+
+# If more than this share of rows is rejected, the run exits non-zero.
+# A file that is 40% broken is not a cleaning job, it is an incident.
+fail_over: 0.25
