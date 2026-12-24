@@ -80,6 +80,10 @@ module-05/          সপ্তাহ ৫ — ভাঙা data: exception, log
   starter/          যে ফাইলগুলো আপনি পূরণ করবেন
   solution/         সমাধান আর নমুনা log
 
+module-07/          সপ্তাহ ৭ — pandas
+  data/             ৫০,০০০ অর্ডারের এক বছরের ডেটা + products.json
+  notebooks/        Colab notebook — ল্যাব আর সমাধান
+
 module-06/          সপ্তাহ ৬ — venv, pip, .env, config, argparse
   RUN_SHEET.md      ক্লাসে চালানোর কমান্ডগুলো
   requirements.txt  pinned dependency

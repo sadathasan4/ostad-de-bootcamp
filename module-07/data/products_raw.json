@@ -1,0 +1,149 @@
+[
+  {
+    "sku":"SKU-1001",
+    "product_name":"Miniket Chal 5kg",
+    "category":"Grocery",
+    "unit_price":620.25,
+    "is_perishable":false
+  },
+  {
+    "sku":"SKU-1002",
+    "product_name":"Soybean Oil 2L",
+    "category":"Grocery",
+    "unit_price":350.0,
+    "is_perishable":false
+  },
+  {
+    "sku":"SKU-1003",
+    "product_name":"Chaa Pata 400g",
+    "category":"Grocery",
+    "unit_price":232.25,
+    "is_perishable":false
+  },
+  {
+    "sku":"SKU-1004",
+    "product_name":"Atta 2kg",
+    "category":"Grocery",
+    "unit_price":145.5,
+    "is_perishable":false
+  },
+  {
+    "sku":"SKU-1005",
+    "product_name":"Chini 1kg",
+    "category":"Grocery",
+    "unit_price":135.0,
+    "is_perishable":false
+  },
+  {
+    "sku":"SKU-1006",
+    "product_name":"Doodh 1L",
+    "category":"Dairy",
+    "unit_price":93.0,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1007",
+    "product_name":"Dahi 500g",
+    "category":"Dairy",
+    "unit_price":125.0,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1008",
+    "product_name":"Panir 200g",
+    "category":"Dairy",
+    "unit_price":180.0,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1009",
+    "product_name":"Dim 12pc",
+    "category":"Dairy",
+    "unit_price":147.25,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1010",
+    "product_name":"Ilish 1kg",
+    "category":"Fish",
+    "unit_price":1520.0,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1011",
+    "product_name":"Rui Mach 1kg",
+    "category":"Fish",
+    "unit_price":480.0,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1012",
+    "product_name":"Chingri 500g",
+    "category":"Fish",
+    "unit_price":690.0,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1013",
+    "product_name":"Broiler Murgi 1kg",
+    "category":"Meat",
+    "unit_price":203.0,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1014",
+    "product_name":"Khashir Mangsho 1kg",
+    "category":"Meat",
+    "unit_price":1150.0,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1015",
+    "product_name":"Gorur Mangsho 1kg",
+    "category":"Meat",
+    "unit_price":780.0,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1016",
+    "product_name":"Alu 2kg",
+    "category":"Vegetable",
+    "unit_price":69.25,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1017",
+    "product_name":"Peyaj 1kg",
+    "category":"Vegetable",
+    "unit_price":73.25,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1018",
+    "product_name":"Tomato 1kg",
+    "category":"Vegetable",
+    "unit_price":88.0,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1019",
+    "product_name":"Apel 1kg",
+    "category":"Fruit",
+    "unit_price":552.5,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1020",
+    "product_name":"Kola 12pc",
+    "category":"Fruit",
+    "unit_price":132.0,
+    "is_perishable":true
+  },
+  {
+    "sku":"SKU-1021",
+    "product_name":"Malta 1kg",
+    "category":"Fruit",
+    "unit_price":410.0,
+    "is_perishable":true
+  }
+]
