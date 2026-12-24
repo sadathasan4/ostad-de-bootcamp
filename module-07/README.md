@@ -40,6 +40,38 @@ jupyter notebook module-07/notebooks/
 
 ---
 
+## Class 2 — Cleaning, Joining & Aggregating
+
+Three raw files in, one report out.
+
+```
+data/
+  orders_raw.csv      12,040 rows — 40 exact duplicates, amounts as text,
+                      timestamps in UTC, some unknown customer ids
+  customers_raw.csv      912 rows — 12 duplicate customer ids, messy names
+  products_raw.json       21 rows — missing two SKUs that orders reference
+notebooks/
+  M7C2_Cleaning_Joining_LAB.ipynb        yours
+  M7C2_Cleaning_Joining_SOLUTION.ipynb   mine — open it after you try
+```
+
+**Check yourself:** 11,124 delivered orders, BDT 7,281,601.00.
+Higher means you did not dedupe the customer file before merging.
+
+### The one to watch for
+
+The timestamps are UTC and the business is in Dhaka (UTC+6). A third of
+the orders fall on a different calendar day once converted, and 125 of
+them cross a month boundary.
+
+The yearly total is identical either way. Every month is wrong.
+
+That is why the bug survives: a reconciliation at the total level — the
+habit from Modules 5 and 6 — passes cleanly. Reconcile at the grain you
+actually report on.
+
+---
+
 ## Files
 
 ```
