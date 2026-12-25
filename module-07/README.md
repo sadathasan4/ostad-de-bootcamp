@@ -124,3 +124,34 @@ the range while `iloc` does not. This will catch you at least once.
 **Parquet keeps your dtypes, CSV re-guesses them.** On this file parquet
 is about 6× smaller and several times faster to read. Use CSV to receive
 and to hand over, parquet for everything in between.
+
+---
+
+## The assignment
+
+**`module-07/assignments/module-07.md`** — covers both classes, due
+before Module 8 Class 1.
+
+Three new files you have not seen, from a Dhaka courier company:
+
+```
+data/
+  deliveries_raw.csv   9,035 rows — 35 exact duplicates, fees as text in
+                       three styles, timestamps in UTC, two money columns
+                       and only one of them is revenue
+  riders_raw.csv         151 rows — 9 duplicated rider_ids, messy names
+  zones_raw.json          18 rows — two zone codes the deliveries use
+                       are missing from it
+```
+
+You build `week-07/report.py`: a pandas CLI that cleans, joins and
+reports. The starter has nine TODOs; `EXPECTED_OUTPUT_module-07.txt`
+has every number you should get, with a pointer to the step to revisit
+if yours disagrees.
+
+The headline to aim for:
+
+```
+REVENUE (delivered only)    BDT 846,892.72
+9,035 = 35 + 1,339 + 7,661   [balanced]
+```

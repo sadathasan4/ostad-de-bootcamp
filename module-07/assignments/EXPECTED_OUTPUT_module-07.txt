@@ -1,0 +1,157 @@
+MODULE 7 ASSIGNMENT — SELF CHECK
+================================================================
+
+Check your numbers against these before you submit. If one of yours
+disagrees, the line next to it tells you which step to go back to.
+
+Your column order, rounding and spacing may differ from mine. Only the
+numbers below have to match.
+
+
+AFTER LOADING                                        (TODO 1)
+----------------------------------------------------------------
+  deliveries_raw.csv rows                       9,035
+  riders_raw.csv rows                             151
+  zones_raw.json rows                              18
+
+  delivery_fee dtype on load              text, not a number
+  cod_amount   dtype on load              text, not a number
+
+  pandas prints that dtype as 'object' on pandas 2.x and 'str' on
+  pandas 3.x. Either way it is not something you can sum.
+
+
+AFTER DEDUPING                                       (TODO 4)
+----------------------------------------------------------------
+  exact duplicate delivery rows                    35
+  deliveries remaining                          9,000
+  duplicate rider_id rows                           9
+  riders remaining                                142
+
+  If you still have 151 rider rows at merge time, your revenue
+  will come out near BDT 896,985 instead of 846,892 — about 5.9%
+  too high, with nothing raised and nothing logged.
+
+
+AFTER PARSING MONEY                                  (TODO 2)
+----------------------------------------------------------------
+  delivery_fee values that failed to parse          0
+  delivery_fee dtype                          float64
+
+  Getting 0 failures is the point: it means your three styles
+  ('84.48', 'Tk 97.44', 'BDT 1,240.50') were all handled. If you
+  get a non-zero count, print the rows that are NaN and look.
+
+
+AFTER THE TIMEZONE CONVERSION                        (TODO 6)
+----------------------------------------------------------------
+  rows that change calendar day   UTC -> Dhaka      964
+  rows that change MONTH                            181
+
+  distinct months, UTC clock                         12
+  distinct months, Dhaka clock                       13   <- 2027-01 appears
+
+  2027-01 on the Dhaka clock:  12 parcels, BDT 1,357.91
+
+  Only 2% of rows move month. That is exactly why this bug
+  survives: it is too small to notice and too real to ignore.
+
+
+AFTER THE MERGE                                      (TODO 7)
+----------------------------------------------------------------
+  rows after both joins                         9,000    <- unchanged
+  deliveries with no matching rider                86
+  deliveries with no matching zone                 75
+  the two unmatched zone codes          ZN-41, ZN-42
+
+  Row count MUST still be 9,000. If it is 9,5xx you skipped the
+  rider dedupe. If it is lower you used how='inner'.
+
+
+THE HEADLINE NUMBERS                                 (TODO 8)
+----------------------------------------------------------------
+  status counts     delivered                    7,661
+                    returned                       638
+                    cancelled                      438
+                    in_transit                     263
+
+  REVENUE (delivered only)             BDT   846,892.72
+  average delivery fee                 BDT       110.55
+
+  Total on the UTC clock               BDT   846,892.72
+  Total on the Dhaka clock             BDT   846,892.72
+
+  Yes — identical. The year total is the same either way. Only the
+  MONTHLY split changes. A reconciliation at the total level passes
+  and tells you nothing.
+
+  cod_amount summed over delivered     BDT 10,079,960.95
+  That is NOT revenue. It is the customer's cash passing through
+  your rider's hands. Roughly 12x the real number. If you reported
+  it, you did not read the column names.
+
+
+MONTHLY REVENUE, DHAKA CLOCK                         (TODO 8)
+----------------------------------------------------------------
+  2026-01    643 parcels     72,129.10
+  2026-02    614             69,299.78
+  2026-03    661             71,939.02
+  2026-04    628             69,769.02
+  2026-05    651             71,527.24
+  2026-06    576             63,360.71
+  2026-07    631             72,292.01
+  2026-08    696             75,868.56
+  2026-09    602             66,791.15
+  2026-10    676             73,658.19
+  2026-11    597             65,240.36
+  2026-12    674             73,659.67
+  2027-01     12              1,357.91
+                            -----------
+                             846,892.72
+
+
+TOP ZONES BY REVENUE
+----------------------------------------------------------------
+  Mirpur        1,066 parcels    109,786.50
+  Uttara          955            100,370.83
+  Gulshan         456             61,798.17
+  Dhanmondi       588             60,598.19
+  Agrabad         539             56,884.12
+
+  Note Gulshan: a third of Mirpur's parcels, more than half the
+  revenue. Average fee 135.52 against Mirpur's 102.99. Worth a
+  sentence in your README.
+
+
+BY VEHICLE
+----------------------------------------------------------------
+                parcels      revenue   avg_fee   avg_kg
+  van             2,439    341,550.78    140.04     3.75
+  motorcycle      3,137    322,038.98    102.66     2.24
+  bicycle         2,011    174,883.77     86.96     1.02
+
+  Careful with the conclusion here. Vans do earn the most per
+  parcel. Look at avg_kg before you write "put everyone in vans".
+
+
+STATUS MIX BY ZONE TYPE (%)                          (TODO 9)
+----------------------------------------------------------------
+                cancelled  delivered  in_transit  returned
+  outer              9.73      64.59        3.50     22.19
+  premium            3.86      89.11        2.05      4.98
+  standard           4.62      86.13        3.13      6.13
+
+  This is the finding. Outer zones return parcels at 4.5x the
+  premium rate and deliver 25 points less often. That is an
+  operations problem that costs real money, and it is invisible
+  until you join zones in.
+
+
+THE RECONCILIATION BLOCK
+----------------------------------------------------------------
+  9,035 = 35 + 1,339 + 7,661   [balanced]
+
+  raw rows = duplicates removed + not delivered + earning a fee.
+
+  If your version does not say 'balanced', do not submit it yet.
+  A report whose arithmetic does not close is not a report.

@@ -1,0 +1,110 @@
+[
+  {
+    "zone_code": "ZN-01",
+    "zone_name": "Gulshan",
+    "city": "Dhaka",
+    "zone_type": "premium"
+  },
+  {
+    "zone_code": "ZN-02",
+    "zone_name": "Banani",
+    "city": "Dhaka",
+    "zone_type": "premium"
+  },
+  {
+    "zone_code": "ZN-03",
+    "zone_name": "Dhanmondi",
+    "city": "Dhaka",
+    "zone_type": "standard"
+  },
+  {
+    "zone_code": "ZN-04",
+    "zone_name": "Mirpur",
+    "city": "Dhaka",
+    "zone_type": "standard"
+  },
+  {
+    "zone_code": "ZN-05",
+    "zone_name": "Uttara",
+    "city": "Dhaka",
+    "zone_type": "standard"
+  },
+  {
+    "zone_code": "ZN-06",
+    "zone_name": "Mohammadpur",
+    "city": "Dhaka",
+    "zone_type": "standard"
+  },
+  {
+    "zone_code": "ZN-07",
+    "zone_name": "Motijheel",
+    "city": "Dhaka",
+    "zone_type": "standard"
+  },
+  {
+    "zone_code": "ZN-08",
+    "zone_name": "Bashundhara",
+    "city": "Dhaka",
+    "zone_type": "premium"
+  },
+  {
+    "zone_code": "ZN-09",
+    "zone_name": "Savar",
+    "city": "Dhaka",
+    "zone_type": "outer"
+  },
+  {
+    "zone_code": "ZN-10",
+    "zone_name": "Keraniganj",
+    "city": "Dhaka",
+    "zone_type": "outer"
+  },
+  {
+    "zone_code": "ZN-11",
+    "zone_name": "Agrabad",
+    "city": "Chattogram",
+    "zone_type": "standard"
+  },
+  {
+    "zone_code": "ZN-12",
+    "zone_name": "Khulshi",
+    "city": "Chattogram",
+    "zone_type": "premium"
+  },
+  {
+    "zone_code": "ZN-13",
+    "zone_name": "Pahartali",
+    "city": "Chattogram",
+    "zone_type": "standard"
+  },
+  {
+    "zone_code": "ZN-14",
+    "zone_name": "Zindabazar",
+    "city": "Sylhet",
+    "zone_type": "standard"
+  },
+  {
+    "zone_code": "ZN-15",
+    "zone_name": "Amborkhana",
+    "city": "Sylhet",
+    "zone_type": "standard"
+  },
+  {
+    "zone_code": "ZN-16",
+    "zone_name": "Boyra",
+    "city": "Khulna",
+    "zone_type": "standard"
+  },
+  {
+    "zone_code": "ZN-17",
+    "zone_name": "Kazir Dewri",
+    "city": "Chattogram",
+    "zone_type": "standard"
+  },
+  {
+    "zone_code": "ZN-18",
+    "zone_name": "Rajshahi Court",
+    "city": "Rajshahi",
+    "zone_type": "outer"
+  }
+]
