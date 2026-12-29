@@ -1,0 +1,1341 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "generated": 1798521898425,
+  "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&...",
+  "title": "USGS Earthquakes (SYNTHETIC OFFLINE FIXTURE)",
+  "status": 200,
+  "api": "1.14.1",
+  "count": 33
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 6.0,
+    "place": "137 km N of Myanmar-India border region",
+    "time": 1793993353000,
+    "updated": 1793993953000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000148",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000148&format=geojson",
+    "felt": 243,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 828,
+    "net": "us",
+    "code": "70000148",
+    "ids": ",us70000148,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 160,
+    "dmin": 3.865,
+    "rms": 0.65,
+    "gap": 114,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 6.0 - Myanmar-India border region"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.4025,
+     24.9333,
+     261.87
+    ]
+   },
+   "id": "us70000148"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.8,
+    "place": "283 km W of central Peru",
+    "time": 1793993591000,
+    "updated": 1793994191000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000155",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000155&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 773,
+    "net": "us",
+    "code": "70000155",
+    "ids": ",us70000155,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 75,
+    "dmin": 9.741,
+    "rms": 1.13,
+    "gap": 33,
+    "magType": "mwr",
+    "type": "earthquake",
+    "title": "M 5.8 - central Peru"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.9379,
+     -13.6157,
+     331.51
+    ]
+   },
+   "id": "us70000155"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.7,
+    "place": "281 km N of southern Alaska",
+    "time": 1793996500000,
+    "updated": 1793997100000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000149",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000149&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 508,
+    "net": "us",
+    "code": "70000149",
+    "ids": ",us70000149,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 53,
+    "dmin": 6.421,
+    "rms": 0.84,
+    "gap": 85,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.7 - southern Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -152.3159,
+     58.8833,
+     309.37
+    ]
+   },
+   "id": "us70000149"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 6.6,
+    "place": "30 km S of Vanuatu",
+    "time": 1793999648000,
+    "updated": 1794000248000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000137",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000137&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 1001,
+    "net": "nc",
+    "code": "70000137",
+    "ids": ",us70000137,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 66,
+    "dmin": 9.03,
+    "rms": 0.55,
+    "gap": 147,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 6.6 - Vanuatu"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     166.6153,
+     -18.0234,
+     351.73
+    ]
+   },
+   "id": "us70000137"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 7.0,
+    "place": "261 km E of south of the Fiji Islands",
+    "time": 1794001076000,
+    "updated": 1794001676000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000153",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000153&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 1,
+    "sig": 1127,
+    "net": "nc",
+    "code": "70000153",
+    "ids": ",us70000153,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 101,
+    "dmin": 1.29,
+    "rms": 0.84,
+    "gap": 56,
+    "magType": "mww",
+    "type": "earthquake",
+    "title": "M 7.0 - south of the Fiji Islands"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     177.881,
+     -21.4727,
+     26.01
+    ]
+   },
+   "id": "us70000153"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 7.1,
+    "place": "268 km S of Hindu Kush region, Afghanistan",
+    "time": 1794004864000,
+    "updated": 1794005464000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000152",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000152&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 1,
+    "sig": 1159,
+    "net": "ak",
+    "code": "70000152",
+    "ids": ",us70000152,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 82,
+    "dmin": 4.282,
+    "rms": 0.59,
+    "gap": 76,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 7.1 - Hindu Kush region, Afghanistan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.1121,
+     37.7783,
+     123.27
+    ]
+   },
+   "id": "us70000152"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.1,
+    "place": "289 km W of Vanuatu",
+    "time": 1794005913000,
+    "updated": 1794006513000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000151",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000151&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 598,
+    "net": "us",
+    "code": "70000151",
+    "ids": ",us70000151,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 138,
+    "dmin": 5.901,
+    "rms": 0.58,
+    "gap": 96,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 5.1 - Vanuatu"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     169.3384,
+     -17.6854,
+     151.95
+    ]
+   },
+   "id": "us70000151"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": null,
+    "place": "99 km E of near the coast of Honshu, Japan",
+    "time": 1794009882000,
+    "updated": 1794010482000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000160",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000160&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 465,
+    "net": "ak",
+    "code": "70000160",
+    "ids": ",us70000160,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 56,
+    "dmin": 7.066,
+    "rms": 0.52,
+    "gap": 24,
+    "magType": "mww",
+    "type": "earthquake",
+    "title": "M ? - near the coast of Honshu, Japan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.9378,
+     36.9176,
+     172.02
+    ]
+   },
+   "id": "us70000160"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 6.1,
+    "place": "141 km N of Myanmar-India border region",
+    "time": 1794010741000,
+    "updated": 1794011341000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000174",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000174&format=geojson",
+    "felt": 682,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 855,
+    "net": "us",
+    "code": "70000174",
+    "ids": ",us70000174,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 102,
+    "dmin": 4.432,
+    "rms": 1.18,
+    "gap": 76,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 6.1 - Myanmar-India border region"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.5163,
+     22.4593,
+     236.54
+    ]
+   },
+   "id": "us70000174"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.4,
+    "place": "216 km S of central Peru",
+    "time": 1794012991000,
+    "updated": 1794013591000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000167",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000167&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 670,
+    "net": "nc",
+    "code": "70000167",
+    "ids": ",us70000167,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 177,
+    "dmin": 3.683,
+    "rms": 1.11,
+    "gap": 176,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 5.4 - central Peru"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.1047,
+     -10.9721,
+     49.53
+    ]
+   },
+   "id": "us70000167"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 6.1,
+    "place": "146 km W of southern Alaska",
+    "time": 1794013526000,
+    "updated": 1794014126000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000161",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000161&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 855,
+    "net": "us",
+    "code": "70000161",
+    "ids": ",us70000161,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 168,
+    "dmin": 7.313,
+    "rms": 1.25,
+    "gap": 149,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 6.1 - southern Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -150.1825,
+     59.8167,
+     432.3
+    ]
+   },
+   "id": "us70000161"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.6,
+    "place": "116 km E of Mindanao, Philippines",
+    "time": 1794015213000,
+    "updated": 1794015813000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000165",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000165&format=geojson",
+    "felt": 203,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 486,
+    "net": "ak",
+    "code": "70000165",
+    "ids": ",us70000165,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 158,
+    "dmin": 0.799,
+    "rms": 1.11,
+    "gap": 101,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.6 - Mindanao, Philippines"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.761,
+     4.8916,
+     213.93
+    ]
+   },
+   "id": "us70000165"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 6.6,
+    "place": "126 km S of Kermadec Islands region",
+    "time": 1794017691000,
+    "updated": 1794018291000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000178",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000178&format=geojson",
+    "felt": 851,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 1001,
+    "net": "us",
+    "code": "70000178",
+    "ids": ",us70000178,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 150,
+    "dmin": 6.658,
+    "rms": 1.28,
+    "gap": 147,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 6.6 - Kermadec Islands region"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -180.0,
+     -32.0672,
+     332.12
+    ]
+   },
+   "id": "us70000178"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 6.5,
+    "place": "73 km W of south of the Fiji Islands",
+    "time": 1794018918000,
+    "updated": 1794019518000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000170",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000170&format=geojson",
+    "felt": 659,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 971,
+    "net": "us",
+    "code": "70000170",
+    "ids": ",us70000170,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 165,
+    "dmin": 9.513,
+    "rms": 0.94,
+    "gap": 175,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 6.5 - south of the Fiji Islands"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     177.1397,
+     -19.0828,
+     313.45
+    ]
+   },
+   "id": "us70000170"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.7,
+    "place": "228 km N of southern Alaska",
+    "time": 1794020634000,
+    "updated": 1794021234000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000159",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000159&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 747,
+    "net": "us",
+    "code": "70000159",
+    "ids": ",us70000159,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 40,
+    "dmin": 2.323,
+    "rms": 1.25,
+    "gap": 129,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 5.7 - southern Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -150.0508,
+     60.4082,
+     597.65
+    ]
+   },
+   "id": "us70000159"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 7.0,
+    "place": "278 km N of Vanuatu",
+    "time": 1794024259000,
+    "updated": 1794024859000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000163",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000163&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 1,
+    "sig": 1127,
+    "net": "us",
+    "code": "70000163",
+    "ids": ",us70000163,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 123,
+    "dmin": 2.827,
+    "rms": 0.61,
+    "gap": 97,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 7.0 - Vanuatu"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     169.3898,
+     -16.6055,
+     177.39
+    ]
+   },
+   "id": "us70000163"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.3,
+    "place": "166 km W of Kermadec Islands region",
+    "time": 1794036731000,
+    "updated": 1794037331000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000179",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000179&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 646,
+    "net": "ak",
+    "code": "70000179",
+    "ids": ",us70000179,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 55,
+    "dmin": 5.82,
+    "rms": 0.86,
+    "gap": 87,
+    "magType": "mwr",
+    "type": "earthquake",
+    "title": "M 5.3 - Kermadec Islands region"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -178.1479,
+     -29.1163,
+     462.83
+    ]
+   },
+   "id": "us70000179"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.0,
+    "place": "232 km S of Kermadec Islands region",
+    "time": 1794040828000,
+    "updated": 1794041428000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000172",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000172&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 575,
+    "net": "us",
+    "code": "70000172",
+    "ids": ",us70000172,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 96,
+    "dmin": 4.713,
+    "rms": 0.52,
+    "gap": 113,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 5.0 - Kermadec Islands region"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -176.6666,
+     -30.7475,
+     14.7
+    ]
+   },
+   "id": "us70000172"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.8,
+    "place": "59 km E of Banda Sea",
+    "time": 1794041761000,
+    "updated": 1794042361000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000171",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000171&format=geojson",
+    "felt": 482,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 773,
+    "net": "nc",
+    "code": "70000171",
+    "ids": ",us70000171,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 26,
+    "dmin": 4.039,
+    "rms": 1.02,
+    "gap": 112,
+    "magType": "mww",
+    "type": "earthquake",
+    "title": "M 5.8 - Banda Sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.7955,
+     -7.1078,
+     364.09
+    ]
+   },
+   "id": "us70000171"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.5,
+    "place": "237 km W of Vanuatu",
+    "time": 1794045212000,
+    "updated": 1794045812000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000181",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000181&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 465,
+    "net": "us",
+    "code": "70000181",
+    "ids": ",us70000181,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 21,
+    "dmin": 8.816,
+    "rms": 0.66,
+    "gap": 57,
+    "magType": "mwr",
+    "type": "earthquake",
+    "title": "M 4.5 - Vanuatu"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     168.6207,
+     -15.8208,
+     37.66
+    ]
+   },
+   "id": "us70000181"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 6.9,
+    "place": "80 km W of Banda Sea",
+    "time": 1794045431000,
+    "updated": 1794046031000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000177",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000177&format=geojson",
+    "felt": 329,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 1095,
+    "net": "us",
+    "code": "70000177",
+    "ids": ",us70000177,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 79,
+    "dmin": 8.155,
+    "rms": 1.13,
+    "gap": 160,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 6.9 - Banda Sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.9404,
+     -7.0038,
+     55.95
+    ]
+   },
+   "id": "us70000177"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.1,
+    "place": "144 km S of Hindu Kush region, Afghanistan",
+    "time": 1794050583000,
+    "updated": 1794051183000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000169",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000169&format=geojson",
+    "felt": 668,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 598,
+    "net": "us",
+    "code": "70000169",
+    "ids": ",us70000169,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 25,
+    "dmin": 9.404,
+    "rms": 1.06,
+    "gap": 75,
+    "magType": "mwr",
+    "type": "earthquake",
+    "title": "M 5.1 - Hindu Kush region, Afghanistan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     68.6152,
+     35.1955,
+     199.36
+    ]
+   },
+   "id": "us70000169"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 6.8,
+    "place": "285 km N of Kermadec Islands region",
+    "time": 1794055579000,
+    "updated": 1794056179000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000176",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000176&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 1063,
+    "net": "ak",
+    "code": "70000176",
+    "ids": ",us70000176,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 153,
+    "dmin": 5.147,
+    "rms": 1.06,
+    "gap": 88,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 6.8 - Kermadec Islands region"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -178.8172,
+     -32.7303,
+     573.9
+    ]
+   },
+   "id": "us70000176"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.3,
+    "place": "164 km S of south of the Fiji Islands",
+    "time": 1794064775000,
+    "updated": 1794065375000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000166",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000166&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 646,
+    "net": "us",
+    "code": "70000166",
+    "ids": ",us70000166,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 89,
+    "dmin": 7.616,
+    "rms": 0.43,
+    "gap": 114,
+    "magType": "mwr",
+    "type": "earthquake",
+    "title": "M 5.3 - south of the Fiji Islands"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     176.3765,
+     -22.9536,
+     21.97
+    ]
+   },
+   "id": "us70000166"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.5,
+    "place": "101 km S of near the coast of Honshu, Japan",
+    "time": 1794067360000,
+    "updated": 1794067960000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000182",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000182&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 465,
+    "net": "ak",
+    "code": "70000182",
+    "ids": ",us70000182,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 80,
+    "dmin": 3.279,
+    "rms": 0.54,
+    "gap": 99,
+    "magType": "mwr",
+    "type": "earthquake",
+    "title": "M 4.5 - near the coast of Honshu, Japan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     142.1707,
+     37.3492,
+     459.06
+    ]
+   },
+   "id": "us70000182"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 7.0,
+    "place": "212 km W of central Peru",
+    "time": 1794071487000,
+    "updated": 1794072087000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000158",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000158&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 1,
+    "sig": 1127,
+    "net": "nc",
+    "code": "70000158",
+    "ids": ",us70000158,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 55,
+    "dmin": 5.335,
+    "rms": 1.26,
+    "gap": 134,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 7.0 - central Peru"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.0097,
+     -13.3102,
+     388.54
+    ]
+   },
+   "id": "us70000158"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.5,
+    "place": "239 km N of Mindanao, Philippines",
+    "time": 1794072816000,
+    "updated": 1794073416000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000164",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000164&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 695,
+    "net": "ak",
+    "code": "70000164",
+    "ids": ",us70000164,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 100,
+    "dmin": 2.094,
+    "rms": 1.25,
+    "gap": 74,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 5.5 - Mindanao, Philippines"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     127.0727,
+     8.1069,
+     563.54
+    ]
+   },
+   "id": "us70000164"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.7,
+    "place": "158 km E of south of the Fiji Islands",
+    "time": 1794074439000,
+    "updated": 1794075039000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000175",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000175&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 508,
+    "net": "nc",
+    "code": "70000175",
+    "ids": ",us70000175,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 164,
+    "dmin": 5.389,
+    "rms": 1.19,
+    "gap": 97,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.7 - south of the Fiji Islands"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     178.135,
+     -22.2777,
+     87.13
+    ]
+   },
+   "id": "us70000175"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.9,
+    "place": "246 km N of near the coast of Honshu, Japan",
+    "time": 1794076912000,
+    "updated": 1794077512000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000157",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000157&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 800,
+    "net": "us",
+    "code": "70000157",
+    "ids": ",us70000157,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 107,
+    "dmin": 6.284,
+    "rms": 1.16,
+    "gap": 139,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 5.9 - near the coast of Honshu, Japan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.6183,
+     35.9522,
+     375.69
+    ]
+   },
+   "id": "us70000157"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 4.8,
+    "place": "168 km N of Izu Islands, Japan region",
+    "time": 1794082207000,
+    "updated": 1794082807000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000162",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000162&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 529,
+    "net": "us",
+    "code": "70000162",
+    "ids": ",us70000162,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 57,
+    "dmin": 3.73,
+    "rms": 0.47,
+    "gap": 33,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 4.8 - Izu Islands, Japan region"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     140.4316,
+     32.9685,
+     160.41
+    ]
+   },
+   "id": "us70000162"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 5.9,
+    "place": "261 km N of Kermadec Islands region",
+    "time": 1794084385000,
+    "updated": 1794084985000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000180",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000180&format=geojson",
+    "felt": 83,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 0,
+    "sig": 800,
+    "net": "nc",
+    "code": "70000180",
+    "ids": ",us70000180,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 71,
+    "dmin": 8.866,
+    "rms": 0.55,
+    "gap": 139,
+    "magType": "mwr",
+    "type": "earthquake",
+    "title": "M 5.9 - Kermadec Islands region"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -177.3118,
+     -31.2776,
+     133.03
+    ]
+   },
+   "id": "us70000180"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 7.0,
+    "place": "237 km N of Banda Sea",
+    "time": 1794086802000,
+    "updated": 1794087402000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000168",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000168&format=geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "reviewed",
+    "tsunami": 1,
+    "sig": 1127,
+    "net": "nc",
+    "code": "70000168",
+    "ids": ",us70000168,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 37,
+    "dmin": 1.443,
+    "rms": 0.58,
+    "gap": 68,
+    "magType": "mwr",
+    "type": "earthquake",
+    "title": "M 7.0 - Banda Sea"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     129.7135,
+     -8.0542,
+     111.26
+    ]
+   },
+   "id": "us70000168"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 6.0,
+    "place": "210 km N of Hindu Kush region, Afghanistan",
+    "time": 1794087893000,
+    "updated": 1794088493000,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us70000173",
+    "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us70000173&format=geojson",
+    "felt": 120,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 828,
+    "net": "us",
+    "code": "70000173",
+    "ids": ",us70000173,",
+    "sources": ",us,",
+    "types": ",origin,phase-data,",
+    "nst": 103,
+    "dmin": 4.032,
+    "rms": 0.48,
+    "gap": 79,
+    "magType": "mb",
+    "type": "earthquake",
+    "title": "M 6.0 - Hindu Kush region, Afghanistan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.5811,
+     34.1621,
+     343.65
+    ]
+   },
+   "id": "us70000173"
+  }
+ ],
+ "bbox": [
+  -180.0,
+  -60.0,
+  0.0,
+  180.0,
+  70.0,
+  700.0
+ ]
+}

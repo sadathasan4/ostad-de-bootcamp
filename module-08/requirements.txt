@@ -1,0 +1,5 @@
+# Module 8 — pinned, so everyone runs the same code.
+
+requests==2.32.3
+pandas==2.2.3
+pyarrow==18.1.0
