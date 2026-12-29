@@ -1,5 +1,13 @@
-# Module 8 — pinned, so everyone runs the same code.
+# Module 8
+#
+# Floors, not pins. pandas 2.2.3 has no prebuilt wheel for Python 3.13+,
+# so pinning it there makes pip build from source -- which needs a C
+# compiler most people do not have installed. A floor lets pip pick a
+# version that ships a wheel for whatever Python you are on.
+#
+# Verified on Python 3.13 with pandas 3.1.2 and on pandas 2.2.3.
 
-requests==2.32.3
-pandas==2.2.3
-pyarrow==18.1.0
+requests>=2.31
+pandas>=2.2
+pyarrow>=15.0
+pytest>=8.0
