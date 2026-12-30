@@ -137,3 +137,128 @@ def test_parquet_keeps_the_timestamp_type(tmp_path):
     back = pd.read_parquet(p)
     assert str(back["time_utc"].dtype).startswith("datetime64")
     assert "UTC" in str(back["time_utc"].dtype)
+
+
+# ============================================================
+#  Class 2 — scraping and normalising
+# ============================================================
+from datetime import datetime, timezone                              # noqa: E402
+import scrape                                                        # noqa: E402
+import normalise                                                     # noqa: E402
+
+
+# ----------------------------------------------------------- date formats
+@pytest.mark.parametrize("text,expect_hour_utc", [
+    ("03 November 2026, 14:25", 8),      # BST 14:25 -> UTC 08:25
+    ("2026-11-03 14:25", 8),
+    ("03/11/2026 02:25 PM", 8),
+    ("  03 November 2026, 14:25  ", 8),  # padded, same answer
+])
+def test_three_date_formats_all_land_on_the_same_utc_hour(text, expect_hour_utc):
+    got = scrape.parse_when(text)
+    assert got is not None, f"failed to parse {text!r}"
+    assert got.tzinfo is not None
+    assert got.hour == expect_hour_utc
+
+
+def test_unparseable_date_returns_none_not_a_crash():
+    assert scrape.parse_when("last Tuesday-ish") is None
+
+
+def test_magnitude_is_pulled_out_of_the_text():
+    assert scrape.parse_magnitude("M 5.4") == 5.4
+    assert scrape.parse_magnitude("5.4") == 5.4
+    assert scrape.parse_magnitude("") is None
+
+
+def test_depth_strips_the_unit():
+    assert scrape.parse_depth("42.0 km") == 42.0
+
+
+# --------------------------------------------------------------- selectors
+SAMPLE = """
+<table id="events"><tbody>
+  <tr class="event" data-bulletin-id="BGS-1">
+    <td class="bid">BGS-1</td><td class="when">2026-11-03 14:25</td>
+    <td class="loc">  Sylhet basin  </td>
+    <td class="magnitude"><span class="mag">M 5.4</span></td>
+    <td class="level lvl-Strong">Strong</td><td class="depth">42.0 km</td>
+    <td class="districts">Sylhet, Dhaka</td><td class="felt"></td>
+  </tr>
+</tbody></table>
+<p class="pager"><a href="page-2.html">Next &raquo;</a></p>
+"""
+
+
+def test_whitespace_is_stripped_from_cells():
+    row = scrape.parse_rows(SAMPLE, "http://x/page-1.html")[0]
+    assert row["place"] == "Sylhet basin"
+
+
+def test_empty_cell_becomes_none_not_empty_string():
+    row = scrape.parse_rows(SAMPLE, "http://x/page-1.html")[0]
+    assert row["felt"] is None
+
+
+def test_next_page_is_followed_when_it_is_a_link():
+    assert scrape.next_page_url(SAMPLE, "http://x/page-1.html").endswith("page-2.html")
+
+
+def test_no_next_link_means_stop():
+    last = SAMPLE.replace('<a href="page-2.html">Next &raquo;</a>', "Next &raquo;")
+    assert scrape.next_page_url(last, "http://x/page-4.html") is None
+
+
+# -------------------------------------------------------------- normalise
+def _bulletin_frame(**over):
+    row = {"bulletin_id": "BGS-1", "when_text": "2026-11-03 14:25",
+           "place": " Sylhet ", "magnitude_text": "M 5.4", "level": "Strong",
+           "depth_text": "42 km", "districts": "Sylhet", "felt": None,
+           "source_url": "http://x"}
+    row.update(over)
+    return normalise.from_bulletin([row], scrape.parse_when,
+                                   scrape.parse_magnitude, scrape.parse_depth)
+
+
+def test_both_sources_produce_the_same_columns():
+    b = _bulletin_frame()
+    u = normalise.from_usgs(features_to_frame([feature()]))
+    assert list(b.columns) == normalise.SCHEMA
+    assert list(u.columns) == normalise.SCHEMA
+
+
+def test_combine_merges_nothing_by_default():
+    """The whole point of Class 2: a union is honest, a silent merge is not."""
+    b = _bulletin_frame()
+    u = normalise.from_usgs(features_to_frame([feature(time_ms=1762180000000)]))
+    rows, queue, stats = normalise.combine([u, b])
+    assert stats["merged_pairs"] == 0
+    assert stats["output_rows"] == len(u) + len(b)
+
+
+def test_every_row_can_be_traced_back_to_its_source():
+    b = _bulletin_frame()
+    u = normalise.from_usgs(features_to_frame([feature()]))
+    rows, _, _ = normalise.combine([u, b])
+    assert set(rows["source"]) <= {"usgs", "bulletin"}
+    assert rows["source"].notna().all()
+
+
+def test_candidates_need_BOTH_time_and_magnitude_to_agree():
+    when = "2026-11-03 14:25"
+    u = normalise.from_usgs(features_to_frame(
+        [feature(time_ms=int(datetime(2026, 11, 3, 8, 26,
+                                      tzinfo=timezone.utc).timestamp() * 1000),
+                 mag=5.4)]))
+    close = _bulletin_frame(when_text=when, magnitude_text="M 5.5")
+    far_mag = _bulletin_frame(when_text=when, magnitude_text="M 9.9")
+
+    assert len(normalise.combine([u, close])[1]) == 1       # time + mag agree
+    assert len(normalise.combine([u, far_mag])[1]) == 0     # mag disagrees
+
+
+def test_a_source_is_never_folded_into_itself():
+    b1 = _bulletin_frame(bulletin_id="BGS-1")
+    b2 = _bulletin_frame(bulletin_id="BGS-2")
+    _, queue, _ = normalise.combine([b1, b2])
+    assert len(queue) == 0

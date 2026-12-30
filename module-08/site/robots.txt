@@ -1,0 +1,10 @@
+# Bureau of Geological Surveys - practice site
+# Robots.txt is not a security control. It is a request.
+# Honouring it is what separates a professional from a nuisance.
+
+User-agent: *
+Crawl-delay: 1
+Disallow: /internal/
+
+# The bulletin pages are fine to read.
+Allow: /bulletins/

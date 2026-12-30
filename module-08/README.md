@@ -210,3 +210,59 @@ how a free API stops being free.
 **Jitter is not a detail.** Without it, every client that got a 429 at
 the same moment comes back at the same moment, and you have rebuilt the
 stampede you were trying to avoid.
+
+
+---
+
+# Class 2 — Web Scraping & PROJECT 2
+
+HTML structure, BeautifulSoup, selectors · politeness and legality ·
+when scraping is the wrong answer
+
+## The practice site
+
+```bash
+python -m http.server 8000 --directory module-08/site
+```
+
+A small static site built for this class. **Not a real organisation,
+generated data.** It is local on purpose:
+
+- it cannot be redesigned at 8pm and break the lab
+- there is no ToS to breach while we are teaching politeness
+- fifty people hitting it at once is fine — it is your own laptop
+- every number is reproducible, so your answer and mine match exactly
+
+It is also deliberately messy: three date formats, magnitudes buried in
+spans, padded cells, empty cells, pagination, and a `robots.txt` that
+disallows `/internal/`. Whether your crawler respects that is part of
+what PROJECT 2 marks.
+
+## Two sources, one schema
+
+`solution/normalise.py` maps both the API and the scraped bulletin onto
+fourteen common columns, with a `source` column on every row.
+
+Six events appear in both sources. They share **no key** — the API has
+coordinates, the bulletin does not. The matcher guesses from time and
+magnitude, and scores:
+
+```
+precision 5/9 = 56%        recall 5/6 = 83%
+```
+
+The highest-confidence pair in the queue is a false positive. No
+tuning fixes this, because the information needed to decide is not in
+the data.
+
+So `combine()` **merges nothing by default**. It unions, flags, and
+writes a review file for a human. That is the lesson.
+
+```bash
+python solution/ingest_all.py --offline --dest module-08/output/combined
+python solution/ingest_all.py --offline --auto-merge    # to measure how wrong it is
+```
+
+## The project
+
+`assignments/project-2.md`
